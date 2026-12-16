@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
 
 const range = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10+']
 
@@ -24,7 +25,18 @@ export default function TourForm({ onDone }) {
 
   return (
     <form className="tour-form" onSubmit={submit}>
-      {sent && <div className="succ-mess">Thank you for contacting us we will get back to you soon.</div>}
+      <AnimatePresence>
+        {sent && (
+          <motion.div
+            className="succ-mess"
+            initial={{ opacity: 0, height: 0, y: -10 }}
+            animate={{ opacity: 1, height: 'auto', y: 0 }}
+            exit={{ opacity: 0, height: 0 }}
+          >
+            ✓ Thank you for contacting us we will get back to you soon.
+          </motion.div>
+        )}
+      </AnimatePresence>
       <div className="frow">
         <input required placeholder="Name *" value={f.name} onChange={set('name')} />
         <input required type="email" placeholder="Email *" value={f.email} onChange={set('email')} />
@@ -74,7 +86,15 @@ export default function TourForm({ onDone }) {
           <option>₹2,00,000</option><option>More than ₹2,00,000</option>
         </select>
       </div>
-      <button type="submit" className="submit-btn">Submit</button>
+      <motion.button
+        type="submit"
+        className="submit-btn"
+        whileHover={{ scale: 1.02, boxShadow: '0 10px 25px rgba(240,138,36,.45)' }}
+        whileTap={{ scale: 0.97 }}
+      >
+        <span className="shine" />
+        Submit
+      </motion.button>
     </form>
   )
 }

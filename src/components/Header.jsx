@@ -1,14 +1,100 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion'
 import { FiMenu, FiX, FiMapPin, FiPhone, FiChevronDown } from 'react-icons/fi'
 import { brand, menu } from '../data'
+import { ease } from '../lib/motion'
+import { Link } from '../lib/router'
+
+function DesktopItem({ m }) {
+  const [hover, setHover] = useState(false)
+  const hasDrop = m.items.length > 0
+  return (
+    <motion.li
+      variants={{ hidden: { opacity: 0, y: -12 }, show: { opacity: 1, y: 0 } }}
+      onMouseEnter={() => setHover(true)}
+      onMouseLeave={() => setHover(false)}
+      className={hover ? 'active' : ''}
+    >
+      <a href="#">
+        {m.title}
+        {hasDrop && (
+          <motion.span animate={{ rotate: hover ? 180 : 0 }} className="caret-wrap">
+            <FiChevronDown className="caret" />
+          </motion.span>
+        )}
+      </a>
+      <motion.span className="nav-underline" initial={false} animate={{ scaleX: hover ? 1 : 0 }} transition={{ duration: 0.3, ease }} />
+      <AnimatePresence>
+        {hasDrop && hover && (
+          <motion.div
+            className={`dropdown ${m.items.length > 6 ? 'mega' : ''}`}
+            initial={{ opacity: 0, y: 14, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 10 }}
+            transition={{ duration: 0.25, ease }}
+          >
+            <h4>{m.title}</h4>
+            <motion.ul initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.015 } } }}>
+              {m.items.map((i) => (
+                <motion.li key={i} variants={{ hidden: { opacity: 0, x: -8 }, show: { opacity: 1, x: 0 } }}>
+                  <a href="#">{i}</a>
+                </motion.li>
+              ))}
+            </motion.ul>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </motion.li>
+  )
+}
+
+function MobileItem({ m, onNavigate }) {
+  const [open, setOpen] = useState(false)
+  const hasDrop = m.items.length > 0
+  return (
+    <motion.li variants={{ hidden: { opacity: 0, x: -20 }, show: { opacity: 1, x: 0 } }}>
+      <a href="#" onClick={(e) => { if (hasDrop) { e.preventDefault(); setOpen(!open) } else onNavigate() }}>
+        {m.title}
+        {hasDrop && (
+          <motion.span animate={{ rotate: open ? 180 : 0 }} className="caret-wrap"><FiChevronDown /></motion.span>
+        )}
+      </a>
+      <AnimatePresence initial={false}>
+        {open && (
+          <motion.ul
+            className="m-sub"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.3, ease }}
+          >
+            {m.items.map((i) => <li key={i}><a href="#" onClick={onNavigate}>{i}</a></li>)}
+          </motion.ul>
+        )}
+      </AnimatePresence>
+    </motion.li>
+  )
+}
 
 export default function Header({ onCustomize }) {
   const [open, setOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+  const { scrollYProgress } = useScroll()
+  const progress = useSpring(scrollYProgress, { stiffness: 120, damping: 25 })
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 60)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   return (
-    <header>
+    <>
+      <motion.div className="scroll-progress" style={{ scaleX: progress }} />
+
       {/* Top contact strip */}
-      <div className="topbar">
+      <motion.div className="topbar" initial={{ y: -40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.5, ease }}>
         <div className="container topbar-inner">
           <ul className="topbar-left">
             <li><FiMapPin /> <span>Contact: {brand.address}</span></li>
@@ -20,43 +106,67 @@ export default function Header({ onCustomize }) {
             <li><a className="tb-btn tb-signup" href="#">Sign Up</a></li>
           </ul>
         </div>
-      </div>
+      </motion.div>
 
       {/* Main nav */}
-      <div className="navbar">
+      <motion.header
+        className={`navbar ${scrolled ? 'scrolled' : ''}`}
+        initial={{ y: -80, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.6, ease, delay: 0.1 }}
+      >
         <div className="container navbar-inner">
-          <a href="#" className="logo">
-            <img src={brand.logo} alt={brand.name} />
-            <span className="logo-text">{brand.name}</span>
-          </a>
+          <Link to="/" className="logo">
+            <motion.img
+              src={brand.logo}
+              alt={brand.name}
+              initial={{ rotate: -90, scale: 0.4, opacity: 0 }}
+              animate={{ rotate: 0, scale: 1, opacity: 1 }}
+              transition={{ type: 'spring', stiffness: 140, damping: 12, delay: 0.3 }}
+              whileHover={{ rotate: 8, scale: 1.08 }}
+            />
+            <motion.span
+              className="logo-text"
+              initial={{ opacity: 0, x: -15 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 0.5 }}
+            >
+              {brand.name}
+            </motion.span>
+          </Link>
 
-          <button className="nav-toggle" onClick={() => setOpen(!open)} aria-label="Menu">
-            {open ? <FiX /> : <FiMenu />}
-          </button>
-
-          <nav className={`main-menu ${open ? 'open' : ''}`}>
-            <ul>
-              {menu.map((m) => (
-                <li key={m.title} className={m.items.length ? 'has-drop' : ''}>
-                  <a href="#">
-                    {m.title} {m.items.length > 0 && <FiChevronDown className="caret" />}
-                  </a>
-                  {m.items.length > 0 && (
-                    <div className={`dropdown ${m.items.length > 6 ? 'mega' : ''}`}>
-                      <h4>{m.title}</h4>
-                      <ul>
-                        {m.items.map((i) => (
-                          <li key={i}><a href="#">{i}</a></li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                </li>
-              ))}
-            </ul>
+          <nav className="main-menu">
+            <motion.ul initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.08, delayChildren: 0.5 } } }}>
+              {menu.map((m) => <DesktopItem key={m.title} m={m} />)}
+            </motion.ul>
           </nav>
+
+          <motion.button whileTap={{ scale: 0.85 }} className="nav-toggle" onClick={() => setOpen(!open)} aria-label="Menu">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.span key={open ? 'x' : 'm'} initial={{ rotate: -90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ rotate: 90, opacity: 0 }} transition={{ duration: 0.2 }}>
+                {open ? <FiX /> : <FiMenu />}
+              </motion.span>
+            </AnimatePresence>
+          </motion.button>
         </div>
-      </div>
-    </header>
+
+        {/* Mobile menu */}
+        <AnimatePresence>
+          {open && (
+            <motion.nav
+              className="mobile-menu"
+              initial={{ height: 0, opacity: 0 }}
+              animate={{ height: 'auto', opacity: 1 }}
+              exit={{ height: 0, opacity: 0 }}
+              transition={{ duration: 0.35, ease }}
+            >
+              <motion.ul initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.06, delayChildren: 0.1 } } }}>
+                {menu.map((m) => <MobileItem key={m.title} m={m} onNavigate={() => setOpen(false)} />)}
+              </motion.ul>
+            </motion.nav>
+          )}
+        </AnimatePresence>
+      </motion.header>
+    </>
   )
 }

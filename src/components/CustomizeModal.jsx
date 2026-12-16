@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
 import { brand } from '../data'
 import TourForm from './TourForm'
 
@@ -10,18 +11,40 @@ export default function CustomizeModal({ open, onClose }) {
     return () => document.removeEventListener('keydown', esc)
   }, [open, onClose])
 
-  if (!open) return null
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal" onClick={(e) => e.stopPropagation()}>
-        <button className="modal-close" onClick={onClose}>Close X</button>
-        <h4 className="modal-title">Customize your <span>Tour</span></h4>
-        <p className="modal-sub">
-          Welcome to {brand.name} Holidays 😊<br />
-          We look forward to serve you from our heart <span className="heart">❤</span>
-        </p>
-        <TourForm onDone={onClose} />
-      </div>
-    </div>
+    <AnimatePresence>
+      {open && (
+        <motion.div
+          className="modal-backdrop"
+          onClick={onClose}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+        >
+          <motion.div
+            className="modal"
+            onClick={(e) => e.stopPropagation()}
+            initial={{ opacity: 0, y: 60, scale: 0.9, rotateX: 12 }}
+            animate={{ opacity: 1, y: 0, scale: 1, rotateX: 0 }}
+            exit={{ opacity: 0, y: 40, scale: 0.95 }}
+            transition={{ type: 'spring', stiffness: 220, damping: 22 }}
+            style={{ transformPerspective: 1000 }}
+          >
+            <motion.button className="modal-close" onClick={onClose} whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
+              Close X
+            </motion.button>
+            <motion.h4 className="modal-title" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 }}>
+              Customize your <span>Tour</span>
+            </motion.h4>
+            <motion.p className="modal-sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }}>
+              Welcome to {brand.name} Holidays 😊<br />
+              We look forward to serve you from our heart{' '}
+              <motion.span className="heart" animate={{ scale: [1, 1.3, 1] }} transition={{ duration: 1, repeat: Infinity }}>❤</motion.span>
+            </motion.p>
+            <TourForm onDone={onClose} animated />
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
   )
 }

@@ -1,11 +1,12 @@
-import { FaFacebookF, FaTwitter, FaWhatsapp, FaLinkedinIn, FaYoutube } from 'react-icons/fa'
+import { motion } from 'framer-motion'
+import { FaFacebookF, FaInstagram, FaWhatsapp, FaYoutube } from 'react-icons/fa'
 import { brand, footerLinks, socials } from '../data'
+import { fadeUp, stagger, inView } from '../lib/motion'
 
 export const socialList = [
   { key: 'facebook', Icon: FaFacebookF },
-  { key: 'twitter', Icon: FaTwitter },
+  { key: 'instagram', Icon: FaInstagram },
   { key: 'whatsapp', Icon: FaWhatsapp },
-  { key: 'linkedin', Icon: FaLinkedinIn },
   { key: 'youtube', Icon: FaYoutube },
 ]
 
@@ -13,32 +14,42 @@ export default function Footer() {
   return (
     <footer>
       <div className="footer">
-        <div className="container footer-grid">
-          <div className="foot-col">
-            <img src={brand.logo} alt={brand.name} className="foot-logo" />
+        <motion.div className="container footer-grid" variants={stagger(0.15)} {...inView}>
+          <motion.div className="foot-col" variants={fadeUp}>
+            <motion.img
+              src={brand.logo} alt={brand.name} className="foot-logo"
+              whileHover={{ rotate: [0, -8, 8, 0], scale: 1.05 }} transition={{ duration: 0.6 }}
+            />
             <h4>Address &amp; Contact Info</h4>
             <p>{brand.address}</p>
             <p><b>Phone:</b> <a href={`tel:${brand.phoneLink}`}>{brand.phone}</a></p>
             <p><b>Email:</b> <a href={`mailto:${brand.email}`}>{brand.email}</a></p>
-          </div>
-          <div className="foot-col">
+          </motion.div>
+          <motion.div className="foot-col" variants={fadeUp}>
             <h4>Support &amp; Help</h4>
             <ul className="foot-links">
-              {footerLinks.map((l) => <li key={l}><a href="#">{l}</a></li>)}
-            </ul>
-          </div>
-          <div className="foot-col">
-            <h4>Follow With Us</h4>
-            <p>Join us on social media for information and updates</p>
-            <ul className="foot-social">
-              {socialList.map(({ key, Icon }) => (
-                <li key={key}>
-                  <a href={socials[key]} className={`s-${key}`} target="_blank" rel="noreferrer" aria-label={key}><Icon /></a>
-                </li>
+              {footerLinks.map((l) => (
+                <li key={l}><motion.a href="#" whileHover={{ x: 6, color: '#ffb22d' }}>› {l}</motion.a></li>
               ))}
             </ul>
-          </div>
-        </div>
+          </motion.div>
+          <motion.div className="foot-col" variants={fadeUp}>
+            <h4>Follow With Us</h4>
+            <p>Join us on social media for information and updates</p>
+            <motion.ul className="foot-social" variants={stagger(0.08, 0.3)}>
+              {socialList.map(({ key, Icon }) => (
+                <motion.li key={key} variants={{ hidden: { scale: 0 }, show: { scale: 1, transition: { type: 'spring', stiffness: 300, damping: 15 } } }}>
+                  <motion.a
+                    href={socials[key]} className={`s-${key}`} target="_blank" rel="noreferrer" aria-label={key}
+                    whileHover={{ y: -5, rotate: 360 }} transition={{ duration: 0.4 }}
+                  >
+                    <Icon />
+                  </motion.a>
+                </motion.li>
+              ))}
+            </motion.ul>
+          </motion.div>
+        </motion.div>
       </div>
       <div className="copy">
         <p>Copyright ©{new Date().getFullYear()} {brand.name} Holidays &amp; Travels - All Rights Reserved</p>

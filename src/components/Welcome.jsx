@@ -1,39 +1,55 @@
-import { FiCompass, FiShield, FiHeadphones } from 'react-icons/fi'
+import { motion } from 'framer-motion'
+import { FaPlane, FaShieldAlt, FaHeadphones } from 'react-icons/fa'
 import { brand, features } from '../data'
 import TopPackages from './TopPackages'
+import SectionTitle from './SectionTitle'
+import { stagger, inView } from '../lib/motion'
 
-const icons = { compass: FiCompass, shield: FiShield, headset: FiHeadphones }
+const icons = { plane: FaPlane, shield: FaShieldAlt, headset: FaHeadphones }
 
 export default function Welcome() {
   return (
     <section className="welcome-bg">
-      <div className="container welcome-box">
-        <div className="spe-title">
-          <h2>Welcome to <span>{brand.name}</span></h2>
-          <div className="title-line"><i /><b /><i /></div>
-          <h5>
+      <motion.div
+        className="container welcome-box"
+        initial={{ opacity: 0, y: 60 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.05 }}
+        transition={{ duration: 0.8 }}
+      >
+        <SectionTitle plain="Welcome to" accent={brand.name}>
+          <motion.h5 variants={{ hidden: { opacity: 0 }, show: { opacity: 1 } }}>
             "{brand.name}" is an Indian based specialist niche service provider for the
             tourism and events markets both domestically and internationally
-          </h5>
-        </div>
+          </motion.h5>
+        </SectionTitle>
 
-        <ul className="features">
+        <motion.ul className="features" variants={stagger(0.18)} {...inView}>
           {features.map((f) => {
             const Icon = icons[f.icon]
             return (
-              <li key={f.title}>
-                <div className="feature-card">
-                  <div className="feature-icon"><Icon /></div>
+              <motion.li
+                key={f.title}
+                variants={{ hidden: { opacity: 0, y: 50, scale: 0.95 }, show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.6 } } }}
+              >
+                <motion.div className="feature-card" whileHover="hover" initial="rest" animate="rest">
+                  <motion.div
+                    className="feature-icon"
+                    variants={{ rest: { rotateY: 0, scale: 1 }, hover: { rotateY: 360, scale: 1.1, transition: { duration: 0.6 } } }}
+                  >
+                    <Icon />
+                  </motion.div>
                   <h3>{f.title}</h3>
                   <p>{f.text}</p>
-                </div>
-              </li>
+                  <motion.span className="feature-bar" variants={{ rest: { scaleX: 0 }, hover: { scaleX: 1 } }} />
+                </motion.div>
+              </motion.li>
             )
           })}
-        </ul>
+        </motion.ul>
 
         <TopPackages />
-      </div>
+      </motion.div>
     </section>
   )
 }
