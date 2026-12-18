@@ -1,3 +1,5 @@
+import vigoDetails from './packageDetails.json'
+
 // ------------------------------------------------------------------
 //  Saara content yahan hai. Images daalne ke liye:
 //  1) photo ko  public/images/  folder mein rakho
@@ -205,5 +207,11 @@ export const packagesList = [...allPackages.values()]
 export function getPackage(slug) {
   const p = allPackages.get(slug)
   if (!p) return null
-  return { ...p, details: { ...defaultDetails, ...(p.details || {}) } }
+  const fill = (v) =>
+    typeof v === 'string' ? v.replace(/\{brand\}/g, brand.name)
+    : Array.isArray(v) ? v.map(fill)
+    : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fill(x)]))
+    : v
+  const own = fill(vigoDetails[slug] || {})
+  return { ...p, details: { ...defaultDetails, ...own, ...(p.details || {}) } }
 }

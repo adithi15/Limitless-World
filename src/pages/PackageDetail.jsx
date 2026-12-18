@@ -60,8 +60,8 @@ function Gallery({ images }) {
 function List({ items, icon: Icon, cls }) {
   return (
     <motion.ul className={`tour-list ${cls}`} variants={stagger(0.05)} {...inView}>
-      {items.map((t) => (
-        <motion.li key={t} variants={{ hidden: { opacity: 0, x: -15 }, show: { opacity: 1, x: 0 } }}>
+      {items.map((t, k) => (
+        <motion.li key={k} variants={{ hidden: { opacity: 0, x: -15 }, show: { opacity: 1, x: 0 } }}>
           <Icon /> <span>{t}</span>
         </motion.li>
       ))}
@@ -114,7 +114,7 @@ export default function PackageDetail({ slug, onBook }) {
         <div className="container book-bar-inner">
           <ul>
             <li><FaRupeeSign /> Price : <b>{formatPrice(p.oldPrice || p.price)}</b></li>
-            {p.duration && <li><FaRegClock /> Duration : <b>{p.duration.replace('&', '/')}</b></li>}
+            {(d.duration || p.duration) && <li><FaRegClock /> Duration : <b>{d.duration || p.duration.replace('&', '/')}</b></li>}
           </ul>
           <motion.button className="link-btn" onClick={onBook} whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
             Book Now
@@ -125,7 +125,11 @@ export default function PackageDetail({ slug, onBook }) {
       <section className="pkg-body">
         <div className="container pkg-box">
           <div className="pkg-main">
-            <Block title="Description"><p className="tour-text">{d.description}</p></Block>
+            {d.description && (
+              <Block title="Description">
+                {d.description.split(/\n\n+/).map((t, k) => <p key={k} className="tour-text">{t}</p>)}
+              </Block>
+            )}
 
             <Block title="Photo Gallery"><Gallery images={d.gallery} /></Block>
 
@@ -158,7 +162,7 @@ export default function PackageDetail({ slug, onBook }) {
 
             <Block title="Inclusions"><List items={d.inclusions} icon={FaCheckCircle} cls="inc" /></Block>
             <Block title="Exclusions"><List items={d.exclusions} icon={FaTimesCircle} cls="exc" /></Block>
-            <Block title="Notes"><List items={d.notes} icon={FaInfoCircle} cls="note" /></Block>
+            {d.notes.length > 0 && <Block title="Notes"><List items={d.notes} icon={FaInfoCircle} cls="note" /></Block>}
 
             <Block title="Booking & Cancellation Policy">
               <h5 className="pol-head">Payment Policy</h5>
@@ -192,8 +196,8 @@ export default function PackageDetail({ slug, onBook }) {
                 </div>
                 <div className="hotel-price">
                   <span className="pp">Price Per Person</span>
-                  {p.oldPrice && <s>Rs. {p.oldPrice.toLocaleString('en-IN')}/-</s>}
-                  <b>Rs. {p.price.toLocaleString('en-IN')}</b>
+                  {(h.oldPrice || p.oldPrice) && <s>Rs. {(h.oldPrice || p.oldPrice).toLocaleString('en-IN')}/-</s>}
+                  <b>Rs. {(h.price || p.price).toLocaleString('en-IN')}</b>
                   <motion.button className="link-btn" onClick={onBook} whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                     Book Now
                   </motion.button>
