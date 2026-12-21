@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 const range = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10+']
 
 const empty = {
+  website: '', // honeypot (bots ke liye chhupa field)
   name: '', email: '', phone: '', days: '', date: '', origin: '', destination: '',
   hotel: '', adults: '', child6: '', child12: '', minBudget: '', maxBudget: '',
 }
@@ -16,8 +17,14 @@ export default function TourForm({ onDone }) {
 
   const submit = (e) => {
     e.preventDefault()
-    // TODO: yahan apna API / email service connect karo
-    console.log('Enquiry:', f)
+    if (f.website) return // bot ne hidden field bhara -> ignore
+    // Saari values trim + length limit (sanitize). React khud HTML escape karta hai.
+    const clean = Object.fromEntries(
+      Object.entries(f).filter(([k]) => k !== 'website').map(([k, v]) => [k, String(v).trim().slice(0, 200)])
+    )
+    // TODO: yahan apna form/email service connect karo (Formspree / EmailJS / Web3Forms)
+    //       aur `clean` bhejo. Koi secret API key frontend code mein mat daalna.
+    void clean
     setSent(true)
     setF(empty)
     setTimeout(() => { setSent(false); onDone && onDone() }, 2500)
@@ -37,13 +44,14 @@ export default function TourForm({ onDone }) {
           </motion.div>
         )}
       </AnimatePresence>
+      <input type="text" name="website" value={f.website} onChange={set('website')} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
       <div className="frow">
-        <input required placeholder="Name *" value={f.name} onChange={set('name')} />
-        <input required type="email" placeholder="Email *" value={f.email} onChange={set('email')} />
+        <input required maxLength={80} autoComplete="name" placeholder="Name *" value={f.name} onChange={set('name')} />
+        <input required maxLength={120} type="email" autoComplete="email" placeholder="Email *" value={f.email} onChange={set('email')} />
       </div>
       <div className="frow">
-        <input required type="tel" pattern="[0-9+ ]{10,14}" placeholder="Contact No *" value={f.phone} onChange={set('phone')} />
-        <input type="number" min="1" placeholder="No of days" value={f.days} onChange={set('days')} />
+        <input required type="tel" maxLength={14} autoComplete="tel" pattern="[0-9+ ]{10,14}" placeholder="Contact No *" value={f.phone} onChange={set('phone')} />
+        <input type="number" min="1" max="60" placeholder="No of days" value={f.days} onChange={set('days')} />
       </div>
       <div className="frow one">
         <input type="text" placeholder="Departure Date" value={f.date}
@@ -52,8 +60,8 @@ export default function TourForm({ onDone }) {
           onChange={set('date')} />
       </div>
       <div className="frow">
-        <input placeholder="Select Origin City" value={f.origin} onChange={set('origin')} />
-        <input placeholder="Select Destination City" value={f.destination} onChange={set('destination')} />
+        <input maxLength={60} placeholder="Select Origin City" value={f.origin} onChange={set('origin')} />
+        <input maxLength={60} placeholder="Select Destination City" value={f.destination} onChange={set('destination')} />
       </div>
       <div className="frow">
         <select value={f.hotel} onChange={set('hotel')}>

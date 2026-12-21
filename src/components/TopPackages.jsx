@@ -37,7 +37,7 @@ function TiltCard({ p, index }) {
       <div className="pack-img-wrap">
         <a href={url} onClick={go(url)}>
           <motion.div variants={{ hover: { scale: 1.1 } }} transition={{ duration: 0.6 }}>
-            <ImageBox src={p.image} alt={p.title} className="pack-img" />
+            <ImageBox src={p.image} alt={p.title} className="pack-img" small />
           </motion.div>
         </a>
         <span className="pack-ribbon">{p.duration.split('&')[0].trim()}</span>

@@ -39,7 +39,8 @@ function Gallery({ images }) {
             dragConstraints={{ left: 0, right: 0 }}
             onDragEnd={(e, info) => { if (info.offset.x < -60) go(1); else if (info.offset.x > 60) go(-1) }}
           >
-            <ImageBox src={images[i]} alt={`Photo ${i + 1}`} className="gallery-img" />
+            <ImageBox src={images[i]} alt="" className="gallery-blur" small eager />
+            <ImageBox src={images[i]} alt={`Photo ${i + 1}`} className="gallery-img" eager />
           </motion.div>
         </AnimatePresence>
         <button className="g-nav prev" onClick={() => go(-1)} aria-label="Previous"><FaChevronLeft /></button>
@@ -49,7 +50,7 @@ function Gallery({ images }) {
       <div className="gallery-thumbs">
         {images.map((src, k) => (
           <button key={k} className={`g-thumb ${k === i ? 'on' : ''}`} onClick={() => { setDir(k > i ? 1 : -1); setI(k) }}>
-            <ImageBox src={src} alt="" className="g-thumb-img" />
+            <ImageBox src={src} alt="" className="g-thumb-img" small />
           </button>
         ))}
       </div>
@@ -233,7 +234,7 @@ export default function PackageDetail({ slug, onBook }) {
               <div className="side-pop">
                 {others.map((o) => (
                   <motion.a key={o.slug} href={packageUrl(o)} onClick={go(packageUrl(o))} className="side-pop-item" whileHover={{ x: 4 }}>
-                    <ImageBox src={o.image} alt={o.title} className="side-pop-img" />
+                    <ImageBox src={o.image} alt={o.title} className="side-pop-img" small />
                     <div>
                       <h4>{o.title}</h4>
                       <span>From <b>{formatPrice(o.price)}</b></span>

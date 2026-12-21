@@ -18,7 +18,7 @@ export const brand = {
   email: 'info@limitlessworld.in',
 }
 
-export const heroImage = '' // e.g. '/images/hero.jpg'
+export const heroImage = '/images/srilanka/15.webp'
 
 export const menu = [
   {
@@ -191,12 +191,88 @@ export const defaultDetails = {
   ],
 }
 
+// ------------------------------------------------------------------
+//  PACKAGE PHOTOS (public/images/<place>/NN.jpg)
+//  cover = card + banner photo, gallery = package page ki Photo Gallery
+// ------------------------------------------------------------------
+export const packageImages = {
+  'love-in-goa-honeymoon-special': {
+    cover: '/images/goa/04.webp',
+    gallery: ["/images/goa/01.webp", "/images/goa/02.webp", "/images/goa/03.webp", "/images/goa/04.webp", "/images/goa/05.webp", "/images/goa/06.webp", "/images/goa/07.webp", "/images/goa/08.webp", "/images/goa/09.webp"],
+  },
+  'goa-budget-trip': {
+    cover: '/images/goa/07.webp',
+    gallery: ["/images/goa/01.webp", "/images/goa/02.webp", "/images/goa/03.webp", "/images/goa/04.webp", "/images/goa/05.webp", "/images/goa/06.webp", "/images/goa/07.webp", "/images/goa/08.webp", "/images/goa/09.webp"],
+  },
+  'delhi-shimla-manali-delhi': {
+    cover: '/images/shimla-manali/09.webp',
+    gallery: ["/images/shimla-manali/01.webp", "/images/shimla-manali/02.webp", "/images/shimla-manali/03.webp", "/images/shimla-manali/04.webp", "/images/shimla-manali/05.webp", "/images/shimla-manali/06.webp", "/images/shimla-manali/07.webp", "/images/shimla-manali/08.webp", "/images/shimla-manali/09.webp", "/images/shimla-manali/10.webp", "/images/shimla-manali/11.webp", "/images/shimla-manali/12.webp", "/images/shimla-manali/13.webp", "/images/shimla-manali/14.webp"],
+  },
+  'kullu-and-manali-volvo-5n-and-6d': {
+    cover: '/images/kullu-manali/07.webp',
+    gallery: ["/images/kullu-manali/01.webp", "/images/kullu-manali/02.webp", "/images/kullu-manali/03.webp", "/images/kullu-manali/04.webp", "/images/kullu-manali/05.webp", "/images/kullu-manali/06.webp", "/images/kullu-manali/07.webp", "/images/manikaran/01.webp", "/images/manikaran/02.webp", "/images/manikaran/03.webp"],
+  },
+  'beautiful-kullu-and-manali-6-nights-and-7-days': {
+    cover: '/images/kullu-manali/02.webp',
+    gallery: ["/images/kullu-manali/01.webp", "/images/kullu-manali/02.webp", "/images/kullu-manali/03.webp", "/images/kullu-manali/04.webp", "/images/kullu-manali/05.webp", "/images/kullu-manali/06.webp", "/images/kullu-manali/07.webp", "/images/manikaran/01.webp", "/images/manikaran/02.webp", "/images/manikaran/03.webp"],
+  },
+  'hong-kong-with-macau': {
+    cover: '/images/hongkong/03.webp',
+    gallery: ["/images/hongkong/01.webp", "/images/hongkong/02.webp", "/images/hongkong/03.webp", "/images/hongkong/04.webp", "/images/hongkong/05.webp", "/images/hongkong/06.webp", "/images/hongkong/07.webp", "/images/hongkong/08.webp", "/images/hongkong/09.webp"],
+  },
+  'kharismatic-kerala-god-s-own-country': {
+    cover: '/images/kerala/01.webp',
+    gallery: ["/images/kerala/01.webp", "/images/kerala/02.webp", "/images/kerala/03.webp", "/images/kerala/04.webp", "/images/kerala/05.webp", "/images/kerala/06.webp", "/images/kerala/07.webp", "/images/kerala/08.webp", "/images/kerala/09.webp", "/images/kerala/10.webp", "/images/kerala/11.webp", "/images/alleppey/01.webp", "/images/alleppey/02.webp", "/images/alleppey/03.webp", "/images/alleppey/04.webp"],
+  },
+  'darjeeling-and-gangtok-tour': {
+    cover: '/images/darjeeling/12.webp',
+    gallery: ["/images/darjeeling/01.webp", "/images/darjeeling/02.webp", "/images/darjeeling/03.webp", "/images/darjeeling/04.webp", "/images/darjeeling/05.webp", "/images/darjeeling/06.webp", "/images/darjeeling/07.webp", "/images/darjeeling/08.webp", "/images/darjeeling/09.webp", "/images/darjeeling/10.webp", "/images/darjeeling/11.webp", "/images/darjeeling/12.webp", "/images/darjeeling/13.webp", "/images/darjeeling/14.webp", "/images/darjeeling/15.webp"],
+  },
+  'andaman-tour-in-budget': {
+    cover: '/images/andaman/10.webp',
+    gallery: ["/images/andaman/01.webp", "/images/andaman/02.webp", "/images/andaman/03.webp", "/images/andaman/04.webp", "/images/andaman/05.webp", "/images/andaman/06.webp", "/images/andaman/07.webp", "/images/andaman/08.webp", "/images/andaman/09.webp", "/images/andaman/10.webp", "/images/andaman/11.webp", "/images/andaman/12.webp", "/images/andaman/13.webp", "/images/andaman/14.webp"],
+  },
+  'ladakh-ex-srinagar-special-customised': {
+    cover: '/images/ladakh/12.webp',
+    gallery: ["/images/ladakh/01.webp", "/images/ladakh/02.webp", "/images/ladakh/03.webp", "/images/ladakh/04.webp", "/images/ladakh/05.webp", "/images/ladakh/06.webp", "/images/ladakh/07.webp", "/images/ladakh/08.webp", "/images/ladakh/09.webp", "/images/ladakh/10.webp", "/images/ladakh/11.webp", "/images/ladakh/12.webp", "/images/ladakh/13.webp", "/images/ladakh/14.webp"],
+  },
+  'golden-himachal-tour': {
+    cover: '/images/himachal/08.webp',
+    gallery: ["/images/himachal/01.webp", "/images/himachal/02.webp", "/images/himachal/03.webp", "/images/himachal/04.webp", "/images/himachal/05.webp", "/images/himachal/06.webp", "/images/himachal/07.webp", "/images/himachal/08.webp", "/images/himachal/09.webp", "/images/himachal/10.webp"],
+  },
+  'magic-of-thailand': {
+    cover: '/images/thailand/05.webp',
+    gallery: ["/images/thailand/01.webp", "/images/thailand/02.webp", "/images/thailand/03.webp", "/images/thailand/04.webp", "/images/thailand/05.webp", "/images/thailand/06.webp", "/images/thailand/07.webp", "/images/thailand/08.webp", "/images/thailand/09.webp"],
+  },
+  'malaysia-langkawi-island-kuala-lumpur': {
+    cover: '/images/malaysia/07.webp',
+    gallery: ["/images/malaysia/01.webp", "/images/malaysia/02.webp", "/images/malaysia/03.webp", "/images/malaysia/04.webp", "/images/malaysia/05.webp", "/images/malaysia/06.webp", "/images/malaysia/07.webp", "/images/malaysia/08.webp", "/images/malaysia/09.webp", "/images/malaysia/10.webp", "/images/malaysia/11.webp"],
+  },
+  'srilanka-splendid': {
+    cover: '/images/srilanka/14.webp',
+    gallery: ["/images/srilanka/01.webp", "/images/srilanka/02.webp", "/images/srilanka/03.webp", "/images/srilanka/04.webp", "/images/srilanka/05.webp", "/images/srilanka/06.webp", "/images/srilanka/07.webp", "/images/srilanka/08.webp", "/images/srilanka/09.webp", "/images/srilanka/10.webp", "/images/srilanka/11.webp", "/images/srilanka/12.webp", "/images/srilanka/13.webp", "/images/srilanka/14.webp", "/images/srilanka/15.webp"],
+  },
+  'super-singapore': {
+    cover: '/images/singapore/10.webp',
+    gallery: ["/images/singapore/01.webp", "/images/singapore/02.webp", "/images/singapore/03.webp", "/images/singapore/04.webp", "/images/singapore/05.webp", "/images/singapore/06.webp", "/images/singapore/07.webp", "/images/singapore/08.webp", "/images/singapore/09.webp", "/images/singapore/10.webp", "/images/singapore/11.webp", "/images/singapore/12.webp"],
+  },
+  'beach-lovers-srilanka': {
+    cover: '/images/srilanka/09.webp',
+    gallery: ["/images/srilanka/05.webp", "/images/srilanka/06.webp", "/images/srilanka/07.webp", "/images/srilanka/08.webp", "/images/srilanka/09.webp", "/images/srilanka/10.webp", "/images/srilanka/11.webp"],
+  },
+}
+
 // Top + Popular dono lists ko ek jagah (slug ke saath)
 const allPackages = (() => {
   const map = new Map()
   ;[...topPackages, ...popularTours].forEach((p) => {
     const slug = slugify(p.title)
     p.slug = slug
+    const imgs = packageImages[slug]
+    if (imgs) {
+      if (!p.image) p.image = imgs.cover
+      p.details = { gallery: imgs.gallery, ...(p.details || {}) }
+    }
     if (!map.has(slug)) map.set(slug, p)
   })
   return map

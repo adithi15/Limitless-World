@@ -28,7 +28,7 @@ export default function PopularTours() {
             >
               <div className="place-img-wrap">
                 <motion.div variants={{ hover: { scale: 1.1 } }} transition={{ duration: 0.6 }} style={{ height: '100%' }}>
-                  <ImageBox src={t.image} alt={t.title} className="place-img" />
+                  <ImageBox src={t.image} alt={t.title} className="place-img" small />
                 </motion.div>
                 <motion.span className="place-price-tag" variants={{ hover: { scale: 1.08, rotate: -3 } }}>
                   {formatPrice(t.price)}

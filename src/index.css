@@ -451,10 +451,11 @@ button { font-family: inherit; cursor: pointer; }
 .tour-head svg { color: var(--orange); font-size: 22px; }
 .tour-text { color: #7f7f7f; font-size: 14.5px; font-weight: 500; margin: 0 0 10px; line-height: 1.8; }
 
-.gallery-main { position: relative; overflow: hidden; border-radius: 10px; height: clamp(240px, 32vw, 420px); background: #eee; touch-action: pan-y; }
+.gallery-main { position: relative; overflow: hidden; border-radius: 10px; height: clamp(280px, 38vw, 480px); background: #1b1f24; touch-action: pan-y; }
 .gallery-slide { position: absolute; inset: 0; cursor: grab; }
 .gallery-slide:active { cursor: grabbing; }
-.gallery-img { height: 100%; pointer-events: none; }
+.gallery-img { position: relative; height: 100%; object-fit: contain; pointer-events: none; }
+.gallery-blur { position: absolute; inset: 0; height: 100%; filter: blur(22px) brightness(.55); transform: scale(1.15); pointer-events: none; }
 .g-nav {
   position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border: 0; border-radius: 10%;
   background: rgba(36,36,36,.75); color: var(--amber); display: grid; place-items: center; z-index: 2; transition: background .2s;
@@ -557,3 +558,9 @@ button { font-family: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   .shine { animation: none; }
 }
+
+/* ---- Image loading: lazy + soft fade-in ---- */
+img.img-box { transition: opacity .45s ease; }
+img.img-box.is-loading { opacity: 0; }
+img.img-box.is-loaded { opacity: 1; }
+.pack-img-wrap, .place-img-wrap, .g-thumb, .side-pop-item .img-box { background: #e9edf2; }

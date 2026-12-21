@@ -2,3 +2,9 @@ node_modules
 dist
 .DS_Store
 *.log
+
+.env
+.env.*
+.sheets
+_original-photos
+logo-original.png
