@@ -210,6 +210,12 @@ export default function seoPrerender() {
         fs.writeFileSync(path.join(outDir, slug + '.html'), html)
       }
 
+      // Galat link pe Vercel ka plain 404 nahi, apni site (React "not found" dikhata hai); Google index nahi karega
+      fs.writeFileSync(path.join(outDir, '404.html'),
+        setHead(tpl, { ...HOME_SEO, title: 'Page not found | ' + SITE_NAME, path: '/' })
+          .replace('<meta name="robots" content="index, follow, max-image-preview:large" />', '<meta name="robots" content="noindex" />')
+          .replace('<!--SEO_JSONLD-->', '').replace('<!--SEO_FALLBACK-->', ''))
+
       const today = new Date().toISOString().slice(0, 10)
       const urls = ['/', ...packagesList.map((p) => '/package/' + p.slug), ...Object.keys(infoPages).map((s) => '/' + s)]
       fs.writeFileSync(path.join(outDir, 'sitemap.xml'),
