@@ -1,5 +1,10 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/package/:slug", "destination": "/package/:slug.html" },
+    { "source": "/:page(about|faq|terms|privacy-policy|booking-cancellation-policy)", "destination": "/:page.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",

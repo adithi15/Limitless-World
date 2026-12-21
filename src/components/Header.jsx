@@ -118,8 +118,6 @@ export default function Header({ onCustomize }) {
           </ul>
           <ul className="topbar-right">
             <li><button className="tb-btn tb-customize" onClick={() => onCustomize()}>Customize</button></li>
-            <li><a className="tb-btn tb-signin" href="#">Sign In</a></li>
-            <li><a className="tb-btn tb-signup" href="#">Sign Up</a></li>
           </ul>
         </div>
       </motion.div>
@@ -135,7 +133,7 @@ export default function Header({ onCustomize }) {
           <Link to="/" className="logo">
             <motion.img
               src={brand.logo}
-              alt={brand.name}
+              alt=""
               initial={{ rotate: -90, scale: 0.4, opacity: 0 }}
               animate={{ rotate: 0, scale: 1, opacity: 1 }}
               transition={{ type: 'spring', stiffness: 140, damping: 12, delay: 0.3 }}

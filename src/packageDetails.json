@@ -1,27 +1,27 @@
 {
  "love-in-goa-honeymoon-special": {
   "duration": "3 Nights/ 4 Days",
-  "description": "You know you are in Goa when life suddenly seems like one big beach party. When whitewashed churches standing amidst swathes of soothing green fields greet you every few metres. You know what susegad means when every day feels like a Sunday. Time slows down here, letting you soak in the charms and flavours of Goa. Tread softly on those sands, listen to the music of waves, feel the breeze in your hair. Because some places are best experienced in slow motion.",
+  "description": "A slow, romantic escape made for newly-weds. Days go by between golden beaches, old Portuguese forts and whitewashed churches, and evenings end with sea breeze and seafood. We take care of the transfers, sightseeing and a private candle-light dinner, so the two of you only have to enjoy Goa together.",
   "itinerary": [
    {
-    "title": "Goa Arrival",
+    "title": "Arrival in Goa",
     "meals": "Candle Light Dinner",
-    "text": "On reaching Goa Airport /railways station, meet our representative who assists while you take a transfer to the hotel. On completing the check-in formalities, take some rest for the day. In the evening, you can go to enjoy a stroll around the beach or indulge in your favorite beach activity. Later enjoy a Romantic Candle Light Dinner arranged specially for you. Overnight stay at the hotel. in goa."
+    "text": "Our representative meets you at Goa airport or railway station and drives you to your hotel. After check-in the day is yours to rest or walk down to the beach. In the evening we arrange a romantic candle-light dinner for the two of you. Overnight in Goa."
    },
    {
-    "title": "North Goa sightseeing tour",
+    "title": "North Goa Sightseeing",
     "meals": "Breakfast",
-    "text": "Have breakfast and get ready to embark on a full-day North Goa sightseeing tour. The first attraction that you will visit on your North Goa tour is the Ancient Fort Aguada and Sinquerim Beach. Later, Explore Coco Beach, Calangute Beach, Baga Beach and Anjuna Beach, etc. Overnight stay at the hotel in goa."
+    "text": "After breakfast we set out for North Goa. Start at the old Fort Aguada and Sinquerim Beach, then spend the day hopping between Coco, Calangute, Baga and Anjuna beaches. Overnight in Goa."
    },
    {
-    "title": "Old / South Goa sightseeing tour",
+    "title": "Old Goa & South Goa Sightseeing",
     "meals": "Breakfast",
-    "text": "Have delicious breakfast and get ready to explore the tourist hotspots of South Goa on the third day of your Goa tour. Visit Shri Shantadurga Temple,Next, take a trip to the churches of Old Goa like Basilica of Bom Jesus and Se Cathedral. Post lunch, visit the Dona Paula Bay and Miramar Beach. Later on, your Goa holiday, indulge in street shopping at the Panjim Market, etc . Overnight stay at the hotel in goa."
+    "text": "Today is about Goa's heritage. Visit Shri Shantadurga Temple, then the Basilica of Bom Jesus and Se Cathedral in Old Goa. After lunch, enjoy the views at Dona Paula and Miramar Beach and finish with shopping at Panjim market. Overnight in Goa."
    },
    {
     "title": "Departure from Goa",
     "meals": "Breakfast",
-    "text": "Post breakfast, check-out from the hotel and you will be transferred to the airport/railway station to reach your home destination, thereby, marking an end to your fun-filled Goa holiday."
+    "text": "After breakfast, check out and we drop you at the airport or railway station for your journey home."
    }
   ],
   "inclusions": [
@@ -45,13 +45,19 @@
    "Entry fees , watersports activities etc.",
    "Meals & services not mentioned in the inclusions"
   ],
-  "notes": [],
+  "notes": [
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest."
+  ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 07 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -68,7 +74,7 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Boshan Hotels - 3 Star - Mapusa"
+     "3 Star hotel in Mapusa (or similar)"
     ],
     "price": 11500,
     "oldPrice": 12500
@@ -76,7 +82,7 @@
    {
     "name": "Super Deluxe Package",
     "hotels": [
-     "Zense Resort Goa - 3 Star - Candolim"
+     "3 Star hotel in Candolim (or similar)"
     ],
     "price": 14800,
     "oldPrice": 18000
@@ -84,7 +90,7 @@
    {
     "name": "Premium Package",
     "hotels": [
-     "Lemon Tree Amarante Beach Resort, Goa - 4 Star - Candolim"
+     "4 Star hotel in Candolim (or similar)"
     ],
     "price": 19500,
     "oldPrice": 22000
@@ -93,42 +99,42 @@
  },
  "delhi-shimla-manali-delhi": {
   "duration": "6 Nights/ 7 Days",
-  "description": "",
+  "description": "Two of Himachal's favourite hill stations in one trip. See colonial Shimla and the meadows of Kufri, then drive up to Manali for temples, Tibetan monasteries and a day in the snow at Rohtang or Solang. Road transfers from Delhi, hotels and daily breakfast and dinner are arranged by us.",
   "itinerary": [
    {
-    "title": "Delhi to Shimla 08 h 30 min (345 km)",
+    "title": "Delhi to Shimla (approx. 345 km, 8–9 hrs)",
     "meals": "Dinner",
-    "text": "Arrive at the Delhi Airport/Railway station. On arrival meet and greet by our representative who will take you Shimla. Dinner and Overnight stay at the hotel in Shimla."
+    "text": "We meet you at Delhi airport or railway station and drive you to Shimla. Check in and rest after the journey. Dinner and overnight in Shimla."
    },
    {
-    "title": "Shimla sightseeing",
+    "title": "Shimla & Kufri Sightseeing",
     "meals": "Breakfast + Dinner",
-    "text": "After having sumptuous breakfast proceed to visit Scandal Point, Mall Road, Shimla Church. Then visit Kufri exotic natural beauty that is surrounded by dense forest and snow capped mountains amidst virgin peaks and flora and fauna where you can completely relax and tune yourselves or get indulge in Adventure sports activities.Dinner and Overnight stay at the hotel in Shimla"
+    "text": "Walk around Scandal Point, the Mall Road and Christ Church, then head to Kufri – pine forests, snow-capped views and optional adventure activities. Dinner and overnight in Shimla."
    },
    {
-    "title": "Shimla-Manali 7 h 30 min (250 km)",
+    "title": "Shimla to Manali (approx. 250 km, 7–8 hrs)",
     "meals": "Breakfast + Dinner",
-    "text": "After having sumptuous breakfast proceed to Manali. Enjoy scenic view during your journey. Dinner & Overnight stay at the hotel in Manali."
+    "text": "After breakfast, drive to Manali along the Beas valley, stopping for views on the way. Dinner and overnight in Manali."
    },
    {
     "title": "Manali Sightseeing",
     "meals": "Breakfast + Dinner",
-    "text": "After having sumptuous breakfast proceed to visit Hadimba Devi Temple also called Dhungri Temple, Manu Temple, Tibetan Monastery, Van Vihar and Vashisth Village. Evening free time for shopping.Dinner & Overnight stay at the hotel in manali."
+    "text": "Visit Hadimba Devi (Dhungri) Temple, Manu Temple, the Tibetan Monastery, Van Vihar and Vashisht village. Evening free for shopping. Dinner and overnight in Manali."
    },
    {
-    "title": "(Full day Trip to Rohtang Pass/ Snow Point )",
+    "title": "Rohtang Pass / Snow Point Excursion",
     "meals": "Breakfast + Dinner",
-    "text": "Rohtang Pass/ Snow Point Sightseeing by Own Cost or By us if Available Permit - Pay on the spot according Union rate. Enjoy the morning breakfast at the hotel and later get ready for an excursion to visit Kothi Gorge, Marhi, Gulaba. Rothang Pass is outstandingly beautiful and is an ideal spot to view the majestic snow covered Himalayas, serene natural surrounding, pristine lake and fairy white snow round the year. Return back to the hotel on time for dinner and overnight stay at the hotel in manali. If Rohtang Pass is closed will take you to Solang valley. Kindly Note: National Green Tribunal is allowing only limited vehicle to Rohtang pass per day. So Rohtang Pass/ Snow Point Sightseeing by Own Cost or By us if Available Permit - Pay on the spot according Union rate"
+    "text": "A full day in the snow via Kothi Gorge, Marhi and Gulaba. Rohtang Pass needs a government permit and only a limited number of vehicles are allowed each day, so the trip runs only if a permit is available; local union vehicle charges are paid on the spot. If Rohtang is closed, we take you to Solang Valley instead. Dinner and overnight in Manali."
    },
    {
-    "title": "Manali-Delhi 12 h 30 min (535 km)",
+    "title": "Manali to Delhi (approx. 535 km, 12–13 hrs)",
     "meals": "Breakfast + Dinner",
-    "text": "After having sumptuous breakfast proceed to Delhi. Reach by evening. Dinner & Overnight stay at the hotel in Delhi."
+    "text": "Drive back to Delhi after breakfast, arriving by evening. Dinner and overnight in Delhi."
    },
    {
-    "title": "Delhi-Mumbai",
+    "title": "Departure from Delhi",
     "meals": "Breakfast",
-    "text": "After breakfast check out from hotel and proceed to Delhi Airport/Railway station to reach your home destination, thereby, marking an end to your fun-filled Himachal holiday."
+    "text": "Check out after breakfast and we drop you at Delhi airport or railway station for your journey home."
    }
   ],
   "inclusions": [
@@ -151,13 +157,20 @@
    "Entry fees into monuments, parks & gardens.",
    "Any increase in cost beyond our control such as fuel and Airfare increase, government levies and all taxes etc."
   ],
-  "notes": [],
+  "notes": [
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest.",
+   "Rohtang Pass entry depends on a limited daily government permit; Solang Valley is the alternative when it is not available."
+  ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 07 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -175,9 +188,9 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Himgiri Hotel - 3 Star - Manali",
-     "Fortuner Hotel - 3 Star - New Delhi",
-     "Alpine Retreat - 3 Star - Shimla"
+     "3 Star hotel in Manali (or similar)",
+     "3 Star hotel in New Delhi (or similar)",
+     "3 Star hotel in Shimla (or similar)"
     ],
     "price": 19850,
     "oldPrice": 22500
@@ -185,10 +198,10 @@
    {
     "name": "Super Deluxe Package",
     "hotels": [
-     "Rohtang Heights - 3 Star - Manali",
-     "Maple Retreat - 3 Star - Manali",
-     "Regent Grand - 4 Star - New Delhi",
-     "The Royal Regency Shimla - 3 Star - Shimla"
+     "3 Star hotel in Manali (or similar)",
+     "3 Star hotel in Manali (or similar)",
+     "4 Star hotel in New Delhi (or similar)",
+     "3 Star hotel in Shimla (or similar)"
     ],
     "price": 25500,
     "oldPrice": 27500
@@ -197,37 +210,37 @@
  },
  "kullu-and-manali-volvo-5n-and-6d": {
   "duration": "5 Nights/ 6 Days",
-  "description": "",
+  "description": "A great-value Manali holiday with overnight Volvo travel from Delhi. Spend three full days in the mountains – Manali's temples and Old Manali, a day in the snow at Rohtang or Solang, and the hot springs of Manikaran with Kullu and Kasol on the way.",
   "itinerary": [
    {
-    "title": "Delhi - Manali",
+    "title": "Delhi to Manali by Volvo",
     "meals": "",
-    "text": "Arrival in Delhi by flight or Train. After you reach Delhi go to R.K Ashram Metro Station (Near New Delhi Railway Stationon your own) latest by 5:00 PM. At sharp 5:30 Depart from Delhi to Manali. Travel by overnight Volvo bus from Delhi to Manali (12 - 14 Hours). Manali-is known as \"Valley of the Gods\" and is an ideal place for the one who is in search of both adventure and leisure. Reach Manali next morning at 6 - 8 AM"
+    "text": "Reach Delhi by flight or train and make your own way to the Volvo boarding point near R.K. Ashram Marg metro station by 5:00 PM. The overnight Volvo leaves around 5:30 PM and reaches Manali – the 'Valley of the Gods' – early next morning (12–14 hours)."
    },
    {
-    "title": "Manali Arrival (Local Sightseeing)",
+    "title": "Manali Arrival & Local Sightseeing",
     "meals": "Dinner",
-    "text": "On arrival at Manali, our driver will pick you up and transfer to the hotel. Check in at the hotel, freshen up and enjoy leisure time at the comfort of your room. Later enjoy the city tour visiting to some of the prominent spots and attractions including Hadimba Devi Temple also called Dhungri Temple, Manu Temple, Shiv Temple ,Club House ,Tibetan Monastery and Vashisth Village. Dinner and Overnight stay will be at the hotel in Manali."
+    "text": "Our driver picks you up in Manali and takes you to the hotel. Rest a while, then visit Hadimba Devi (Dhungri) Temple, Manu Temple, Shiv Temple, the Club House, the Tibetan Monastery and Vashisht village. Dinner and overnight in Manali."
    },
    {
-    "title": "Manali (Day Trip to Rohtang Pass/ Snow Point )",
+    "title": "Rohtang Pass / Snow Point Excursion",
     "meals": "Breakfast + Dinner",
-    "text": "Rohtang Pass Sightseeing by Own Cost or by us if Available Permit - Pay on the spot according Union rate Enjoy the morning breakfast at the hotel and later get ready for an excursion to visit Kothi Gorge, Marhi, Gulaba. Rothang Pass is outstandingly beautiful and is an ideal spot to view the majestic snow covered Himalayas, serene natural surrounding, pristine lake and fairy white snow round the year. Return back to the hotel on time for dinner and overnight stay. If Rohtang Pass is closed will take you to Solang valley. Kindly Note: National Green Tribunal is allowing only limited vehicle to Rohtang pass per day. So Rohtang Pass/ Snow Point Sightseeing by Own Cost or By us if Available Permit - Pay on the spot according Union rate"
+    "text": "After breakfast, head for the snow via Kothi Gorge, Marhi and Gulaba. Entry to Rohtang Pass depends on a limited daily government permit, so this visit is at your own cost or arranged by us when a permit is available; local union vehicle charges are paid on the spot. If Rohtang is closed, we go to Solang Valley instead. Dinner and overnight in Manali."
    },
    {
-    "title": "Manali- Full Day Trip to Kullu( 45Kms) & Manikaran ( 80Kms )",
+    "title": "Kullu & Manikaran Day Trip",
     "meals": "Breakfast + Dinner",
-    "text": "Enjoy the morning breakfast at the hotel and later get ready for an excursion to visit Manikaran. Manikaran has the World’s hottest Suplhur Spring Waters ,Parvati River, and is a holy place for Hindus & Sikhs alike. Return back to Kullu town enroute visiting the Kasol valley, Rafting in the Beas River, Angora Farm ,Vaishnodevi Temple & famous Kullu Shawl Industry. Drive back to Manali by evening. Overnight stay at the Hotel in Manali."
+    "text": "Drive to Manikaran, famous for its hot sulphur springs on the Parvati river and its gurudwara and temples. On the way back see Kasol, the Kullu shawl factories, Angora rabbit farm and Vaishno Devi temple; river rafting on the Beas is optional. Return to Manali for dinner and overnight."
    },
    {
-    "title": "Manali - Delhi Departure",
+    "title": "Manali to Delhi by Volvo",
     "meals": "Breakfast",
-    "text": "Morning enjoy the breakfast and check out from the hotel at 12 noon (Luggage can be kept at reception or bell desk. You can visit Mall road (On your own- you can take local taxis) and enjoy shopping antiques, shawls and handicrafts. Evening boardthevolvo from Manali at 4.00 PM and proceed towards Delhi. Overnight Journey."
+    "text": "Check out by noon after breakfast (your luggage can stay at the reception). Spend the afternoon shopping on Mall Road for shawls and handicrafts, then board the evening Volvo (around 4:00 PM) for an overnight journey to Delhi."
    },
    {
-    "title": "Arrival in Delhi- Tour Ends",
+    "title": "Arrival in Delhi – Tour Ends",
     "meals": "",
-    "text": "Arrival at Delhi in Morning , the glorious tour to the heavenly Manali comes to an end…"
+    "text": "Reach Delhi in the morning. Your Manali holiday ends here."
    }
   ],
   "inclusions": [
@@ -264,13 +277,20 @@
    "Horse/ Pony ride, river rafting, river crossing, paragliding or any such activities",
    "Anything not mentioned in the inclusions"
   ],
-  "notes": [],
+  "notes": [
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest.",
+   "Volvo seats are confirmed subject to availability; boarding points and timings are shared before travel."
+  ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 10 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -288,8 +308,8 @@
    {
     "name": "Standard Package",
     "hotels": [
-     "New Harmony Inn - 2 Star - Manali",
-     "Suraj Cottage - 2 Star - Manali"
+     "2 Star hotel in Manali (or similar)",
+     "2 Star hotel in Manali (or similar)"
     ],
     "price": 7800,
     "oldPrice": 8500
@@ -297,8 +317,8 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Himgiri Hotel - 3 Star - Manali",
-     "Keylinga Inn - 3 Star - Manali"
+     "3 Star hotel in Manali (or similar)",
+     "3 Star hotel in Manali (or similar)"
     ],
     "price": 9950,
     "oldPrice": 11800
@@ -306,8 +326,8 @@
    {
     "name": "Super Deluxe Package",
     "hotels": [
-     "Rohtang Heights - 3 Star - Manali",
-     "Maple Retreat - 3 Star - Manali"
+     "3 Star hotel in Manali (or similar)",
+     "3 Star hotel in Manali (or similar)"
     ],
     "price": 13500,
     "oldPrice": 16000
@@ -315,7 +335,7 @@
    {
     "name": "Premium Package",
     "hotels": [
-     "River Country Resort - 4 Star - Manali"
+     "4 Star hotel in Manali (or similar)"
     ],
     "price": 17800,
     "oldPrice": 19000
@@ -324,32 +344,32 @@
  },
  "hong-kong-with-macau": {
   "duration": "4 Nights/ 5 Days",
-  "description": "",
+  "description": "Two cities, one trip. Ride up to Victoria Peak, cruise past Hong Kong's skyline and shop in Tsim Sha Tsui, then take the ferry to Macau for its colourful old town, casinos and Portuguese-Chinese streets. Hotels, transfers, the city tour and ferry tickets are included.",
   "itinerary": [
    {
     "title": "Arrival in Hong Kong",
     "meals": "",
-    "text": "Arrive at Hong Kong Airport. Sit back in your vehicle and proceed to the hotel for check-in. Rest of the day at leisure or to explore on your own. Overnight stay at the Hotel."
+    "text": "Arrive at Hong Kong airport and transfer to your hotel. The rest of the day is free to settle in or explore. Overnight in Hong Kong."
    },
    {
-    "title": "Hong Kong Sightseeing",
-    "meals": "BreakFast",
-    "text": "Have breakfast and pick up from hotel lobby & proceed to Hong Kong City tour visiting the famous city attractions like- Victoria Peak (Top-Level), Harbour front Promenade, old Jewellery factory, Aberdeen Village Aberdeen Fishing Village, One the city tour is done our representative will drop you at Tsim Sha Tsui shopping area. Return to hotel by own. Overnight stay at the Hotel."
-   },
-   {
-    "title": "Hong Kong - Macau",
+    "title": "Hong Kong City Tour",
     "meals": "Breakfast",
-    "text": "Have breakfast at the Hotel, check out from the hotel and get transferred to Ferry Pier for your Ferry transfer to Macau, On reaching Macau, get transferred to your hotel and check in (Standard Check-in time is 15 hrs) Overnight stay at the Hotel in Macau"
+    "text": "After breakfast, a guided city tour covers Victoria Peak, the harbourfront promenade, a jewellery workshop and Aberdeen fishing village. The tour ends at Tsim Sha Tsui for shopping; return to the hotel on your own. Overnight in Hong Kong."
    },
    {
-    "title": "Macau",
+    "title": "Hong Kong to Macau by Ferry",
     "meals": "Breakfast",
-    "text": "Have breakfast and explore Macau on your own. Overnight stay at the Hotel in Macau."
+    "text": "Check out after breakfast and transfer to the ferry pier for your ride to Macau. On arrival, transfer to your hotel (standard check-in is 3 PM). Overnight in Macau."
    },
    {
-    "title": "Macau- Hong Kong Departure",
+    "title": "Macau at Leisure",
     "meals": "Breakfast",
-    "text": "Have sumptuous breakfast and check out from the hotel, board your bus from the hotel for your transfer to the Macau Ferry Terminal, you will take direct Ferry from Macau to Hong Kong Airport to board your flight for home."
+    "text": "A free day to explore Macau – the Ruins of St. Paul's, Senado Square, the Venetian and the Cotai Strip. Overnight in Macau."
+   },
+   {
+    "title": "Departure via Hong Kong Airport",
+    "meals": "Breakfast",
+    "text": "After breakfast, check out and transfer to the Macau ferry terminal for the direct ferry to Hong Kong airport and your flight home."
    }
   ],
   "inclusions": [
@@ -373,20 +393,19 @@
    "Peak Season surcharges"
   ],
   "notes": [
-   "The package price is valid for a minimum 02 PAX travelling together",
-   "All tours and sightseeing will be on SIC basis. (Shared Bus/ Coach)",
-   "Confirmations of hotels are subject to availability. Alternate accommodation of same grade will be provided in case of non-availability of the above-mentioned hotel(s)",
-   "The rooms provided are of base category in the mentioned hotels",
-   "Check-in & Check-out time will be as per the hotel’s policy. Provisions for early check-in or late check-out will be subject to hotel’s room availability & extra charges",
-   "Any breakage/ damage to hotel / bus property shall be paid directly at the hotel.",
-   "We hold the right to change the tour itinerary based on the circumstances considering the smooth functioning and safety of the tour participants."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Tours and transfers are on a shared (SIC) basis unless mentioned otherwise.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Any damage to hotel or vehicle property is to be paid directly by the guest.",
+   "We may change the order of the itinerary when needed for the smooth running and safety of the tour."
   ],
   "paymentPolicy": [
    "30% of the total tour amount OR INR 10000 which ever is higher to be paid at the time of initial booking (Non- Refundable & Non- transferable)",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 15 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure – Initial Booking Amount",
    "29- 15 days prior to departure - 60 % of tour cost will be charges as penalty",
@@ -403,8 +422,8 @@
    {
     "name": "Super Deluxe Package",
     "hotels": [
-     "Regal Oriental Hotel - 4 Star - Hong Kong",
-     "Hotel Royal Macau - 4 Star - Macau"
+     "4 Star hotel in Hong Kong (or similar)",
+     "4 Star hotel in Macau (or similar)"
     ],
     "price": 38500,
     "oldPrice": 42000
@@ -413,37 +432,37 @@
  },
  "kharismatic-kerala-god-s-own-country": {
   "duration": "6 Nights/ 7 Days",
-  "description": "Kerala is manna for a traveller's soul. With its inviting foliage, soothing backwaters, nourishing ayurvedic massages, and replenishing cuisines, Kerala can breathe verve and vigour in world weary souls. Walk along its aromatic swathes of tea, coffee and spice plantations. Pay its varied wildlife a visit at national parks and sanctuaries. Disconnect from the world as you sail along its coastline in a houseboat. Feel every cell of your body come alive as traditional masseurs wean away your stress with their skilful hands. Refresh. Revive. Rejuvenate in God's own country.",
+  "description": "Kerala at an easy pace – misty tea estates in Munnar, spice gardens and wildlife in Thekkady, and a night on the backwaters of Alleppey. Expect waterfalls on the drive, Kathakali and Kalaripayattu shows if you like, home-style Kerala food and plenty of green.",
   "itinerary": [
    {
-    "title": "Cochin Airport to Munnar – 165 kms apprx 4 hrs drive",
+    "title": "Cochin to Munnar (approx. 165 km, 4 hrs)",
     "meals": "Dinner",
-    "text": "Welcome to God s Own Country. Upon arrival our representative will greet you at Cochin Airport. Later proceed to Munnar, the place where the unfolded green carpet is waiting for you. Munnar is breathtakingly beautiful, a haven of peace and tranquility - the idyllic tourist destination in God's own country. Munnar is the gateway of Hills in South India. On the way you can also watch the lovely waterfalls in Cheeyappara and colourful flowers in Blossom Garden. Reach & check in at the hotel and relax for a while amidst the comforts of your room. Explore the rest of the day along with the nature. Overnight stay at the Hotel/ Resort"
+    "text": "We meet you at Cochin airport and drive up to Munnar through rolling tea country, stopping at the Cheeyappara waterfalls and a flower garden on the way. Check in and enjoy the cool hill air. Overnight in Munnar."
    },
    {
     "title": "Munnar Sightseeing",
     "meals": "Breakfast + Dinner",
-    "text": "Enjoy the sumptuous breakfast. Later proceed for a morning sightseeing trip of Munnar; visiting Eravikulam National Park where you can see the very rare mountain goats locally called the NilgiriTahr.(National Park is Closed during breeding season. Please check with us regarding the visit prior to your arrival)&Tea Gardens along with Tea Museum (Closed on Monday).Rose Garden,Echo Point, Mattupetty Dam, which offers many fascinating sights to relish. The Shola forests around Mattupetty are ideal for trekking and bird watching, with the variety of birds found there. Kundala is a picturesque town located at the confluence of three mountain streams namely Mudrapuzha, Nallathanni and Kundala Overnight stay at the Hotel/Resort"
+    "text": "Visit Eravikulam National Park, home of the rare Nilgiri Tahr (closed during the breeding season – check with us before travel), the tea gardens and Tea Museum (closed Mondays), the Rose Garden, Echo Point, Mattupetty Dam and the scenic Kundala lake area. Overnight in Munnar."
    },
    {
-    "title": "Munnar- Thekkady – 92 kms apprx 3 hrs drive",
+    "title": "Munnar to Thekkady (approx. 92 km, 3 hrs)",
     "meals": "Breakfast + Dinner",
-    "text": "Have breakfast at leisure and then we depart for Thekkady. Check-in at the hotel and free time to relax or explore Thekkady as per your convenience. Overnight stay at the hotel in Thekkady."
+    "text": "Drive to Thekkady after breakfast. Check in and spend the afternoon at leisure among the spice gardens. Overnight in Thekkady."
    },
    {
     "title": "Thekkady Sightseeing",
     "meals": "Breakfast + Dinner",
-    "text": "Enjoy the breakfast and proceed to the most attractive feature of Thekkady i.e. Periyar Wild life Sanctuary. The place where one can go for a Wildlife cruise to view a large variety of wildlife like Wild Elephants, NilgiriLangur, Sambar Deer, Wild Bison, Wild Boar etc, and quite a lot of unique birds can also be spotted. You can recreate yourself by having Optional activities like spice plantation Tour, Bamboo Rafting, Trekking and Elephant ride. Kadath kalari & navarasa kathakali.Overnight stay at the Hotel/Resort."
+    "text": "Take a boat ride on Periyar lake inside the wildlife sanctuary to spot elephants, bison, sambar deer and many birds. Optional: spice plantation tour, bamboo rafting, trekking, Kathakali or Kalaripayattu show. Overnight in Thekkady."
    },
    {
-    "title": "Thekkady- Alleppey -138 kms apprx 4hrs drive",
-    "meals": "Breakfast Lunch (Houseboat) Dinner",
-    "text": "(Hotel stay) BREAKFAST & DINNER After breakfast Check out your Hotel and drive to Alleppey. Check-in at the hotel and then visit Mullakkal Temple, Alleppey Beach, Marari Beach etc. Overnight stay at the hotel/ resort. — OR — (Houseboat stay) BREAKFAST-LUNCH- DINNER After breakfast Check out your resort and drive to Alleppey; also known as Venice of the east by its special geographical features as the place is famous for its vast back water stretches and paddy fields. By 12 pm you can board your houseboat to explore the back waters and its serene beauty. Enjoy cruising along the beautiful backwaters of Kerala, enjoy delicious local cuisines and an overnight stay onboard in Houseboat."
+    "title": "Thekkady to Alleppey (approx. 138 km, 4 hrs)",
+    "meals": "Breakfast + Dinner (Lunch on houseboat)",
+    "text": "Drive to Alleppey, the 'Venice of the East'. Choose a hotel stay with visits to Mullakkal Temple and Alleppey and Marari beaches, or board a houseboat around noon to cruise the backwaters with freshly cooked Kerala meals and an overnight stay on board."
    },
    {
-    "title": "Alleppey to Cochin Departure -55 KmsAppx 1 hour drive",
+    "title": "Alleppey to Cochin (approx. 55 km, 1 hr) – Departure",
     "meals": "Breakfast",
-    "text": "Enjoy the breakfast. Later pack your baggages with a promise to return once again to this part of the world.... Proceed on time to board your flight/ Train from Cochin Airport/ Station."
+    "text": "After breakfast, drive to Cochin airport or railway station for your journey home."
    }
   ],
   "inclusions": [
@@ -465,13 +484,19 @@
    "Any increase in cost beyond our control such as fuel and Airfare increase, government levies and all taxes etc.",
    "Rs.800/- per room per day for A/c Room Supplementary charge at Munnar / Thekkady"
   ],
-  "notes": [],
+  "notes": [
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest."
+  ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 07 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -489,9 +514,9 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Las Palmas Hotel - 3 Star - Munnar",
-     "Silver Crest Resort - 3 Star - Thekkady",
-     "Arcadia Regency - 3 Star - Alappuzha"
+     "3 Star hotel in Munnar (or similar)",
+     "3 Star hotel in Thekkady (or similar)",
+     "3 Star hotel in Alappuzha (or similar)"
     ],
     "price": 20200,
     "oldPrice": 22500
@@ -500,27 +525,27 @@
  },
  "goa-budget-trip": {
   "duration": "03 Nights/ 04 Days",
-  "description": "Located on the Western Ghats of Konkan, Goa is known as the smallest and the fourth smallest populated state of India. Goa is bounded by Maharashtra to its north, eastern and southern boundaries were formed by Karnataka, while the western coast is formed by Arabian Sea. Soak yourself in the beautiful beaches of Goa.",
+  "description": "A light-on-the-pocket Goa holiday for friends and young travellers. We arrange your stay and airport or station transfers, and you explore on a rented bike at your own pace – North Goa's party beaches one day, Old Goa's churches and Panjim the next.",
   "itinerary": [
    {
     "title": "Arrival in Goa",
-    "meals": "NA",
-    "text": "Arrive at Airport/ Railway Station, Meet our representative and sit back in your private car who will drive you to your hotel. Check-in at the hotel and enjoy your time at leisure or to explore on your own."
+    "meals": "",
+    "text": "Our representative picks you up from the airport or railway station and drops you at your hotel. Check in and spend the rest of the day relaxing or exploring nearby. Overnight in Goa."
    },
    {
-    "title": "North Goa (NO CAR)",
+    "title": "North Goa (self-drive, no car)",
     "meals": "Breakfast",
-    "text": "Have breakfast and you can hire local bike to explore North Goa Sightseeing visiting Fort Aguada, Sinquerim Beach, Candolim Beach, Calangute, Baga & Anjuna Beach. Overnight stay at the Hotel"
+    "text": "After breakfast, hire a local bike and ride through North Goa – Fort Aguada, Sinquerim, Candolim, Calangute, Baga and Anjuna beaches. Overnight in Goa."
    },
    {
-    "title": "Old Goa/ Panjim ( NO CAR)",
+    "title": "Old Goa & Panjim (self-drive, no car)",
     "meals": "Breakfast",
-    "text": "Have sumptuous breakfast and hire local bike and depart for Old Goa sightseeing visiting Basilica of Bom Jesus Church, Mangueshi Temple. Later visit Dona Paula, Miramar Beach & Panjim. Overnight stay at the hotel"
+    "text": "Ride to Old Goa to see the Basilica of Bom Jesus and Mangueshi Temple, then continue to Dona Paula, Miramar Beach and Panjim city. Overnight in Goa."
    },
    {
-    "title": "Goa Departure",
+    "title": "Departure from Goa",
     "meals": "Breakfast",
-    "text": "Have breakfast and check-out of the hotel. Get transferred to Airport/ Railway station to board your flight/ train for home. TOUR CONCLUDES WITH MEMORIES TO CHERISH"
+    "text": "Check out after breakfast and get dropped at the airport or railway station for your onward journey."
    }
   ],
   "inclusions": [
@@ -538,17 +563,19 @@
    "Anything not mentioned in the inclusions"
   ],
   "notes": [
-   "The above cost is based on minimum 2 pax travelling together",
-   "The itinerary is just for information, Vehicle cost is not included for sightseeing",
-   "You can hire bike/ activa from hotel for sightseeing (extra cost )",
-   "Contact us if you need Car."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest.",
+   "Sightseeing is self-drive – bikes or scooters can be hired from the hotel at extra cost. Ask us if you prefer a car."
   ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 10 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -567,7 +594,7 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Antara Goa - 3 Star - Calangute"
+     "3 Star hotel in Calangute (or similar)"
     ],
     "price": 5800,
     "oldPrice": 6500
@@ -576,32 +603,32 @@
  },
  "andaman-tour-in-budget": {
   "duration": "04 Nights/ 05 Days",
-  "description": "A perfect getaway to Andaman if you have fewer days in your hands and want to enjoy your time on the pristine beaches of Havelock Island. You also get the opportunity to enjoy various water sports activities directly payable on the spot.\n\nHoneymooners can arrange candlelight dinner on the beachside at very attractive rates.\n\nAll in all a perfect itinerary for anyone looking for a short yet leisurely and value-for-money trip to Andaman in budget.",
+  "description": "A short, well-planned Andaman trip for those with limited days. Learn the history at Cellular Jail, relax on Radhanagar Beach in Havelock – one of Asia's finest – and try snorkelling or water sports at Elephant Beach, Ross Island and North Bay.",
   "itinerary": [
    {
     "title": "Arrival in Port Blair",
-    "meals": "NA",
-    "text": "On arrival at Port Blair Airport, meet our representative who will take you to the hotel. After Lunch proceed to Cobryn Cove beach. Evening We visit Cellular Jail for the Light & Sound Show."
+    "meals": "",
+    "text": "We meet you at Port Blair airport and take you to your hotel. After lunch, visit Corbyn's Cove beach, and in the evening watch the light and sound show at the Cellular Jail. Overnight in Port Blair."
    },
    {
     "title": "Port Blair to Havelock by Ferry",
     "meals": "Breakfast",
-    "text": "Port Blair to Havelock: After Breakfast proceed to Havelock by Private Ferry. Drop to your Resort. Visit Radhanagar Beach. Overnight in Havelock."
+    "text": "Take the private ferry to Havelock Island after breakfast and check in at your resort. Spend the afternoon and sunset at Radhanagar Beach. Overnight in Havelock."
    },
    {
     "title": "Havelock to Port Blair",
     "meals": "Breakfast",
-    "text": "Morning is free for some optional leisure activities Scuba /Snorkeling -Trip to Elephant beach Snorkeling / High Sea Fishing (own cost). Back to Port Blair. Evening visit City Market for shopping and collection of Souvenirs."
+    "text": "The morning is free for optional activities at your own cost – scuba diving, snorkelling at Elephant Beach or sea fishing. Ferry back to Port Blair and shop for souvenirs at the city market in the evening. Overnight in Port Blair."
    },
    {
     "title": "Ross Island & North Bay",
     "meals": "Breakfast",
-    "text": "Today We visit Ross Island (Erstwhile Capital of British Regime) & North Bay where we can induldge in Water Sport Activities."
+    "text": "Visit Ross Island, the old British administrative headquarters, and North Bay, where you can try water sports. Overnight in Port Blair."
    },
    {
-    "title": "",
+    "title": "Departure from Port Blair",
     "meals": "Breakfast",
-    "text": "Have breakfast and proceed to Port Blair Airport to board flight for Home. TOUR CONCLUDES WITH MEMORIES TO CHERISH"
+    "text": "After breakfast, transfer to Port Blair airport for your flight home."
    }
   ],
   "inclusions": [
@@ -623,28 +650,22 @@
    "Any increase in cost beyond our control such as fuel and Airfare increase"
   ],
   "notes": [
-   "Entry Tickets, Permits & ferry tickets will applicable to the child above 3 years.",
-   "Any changes in Govt. taxes, Hotel Tariff, etc will be intimated before confirming the Package.",
-   "High season surcharge will be applicable from 15Dec – 15Jan. The rates are valid for Indian National only.",
-   "Room category in all packages is the base category rooms. In case we are not able to provide the same hotels as mentioned, than we shall provide similar alternate Hotels in the similar Category.",
-   "OPTIONAL LEISURE ACTIVITIES AT HAVELOCK ISLAND:",
-   "Snorkeling trip to Elephant Beach by Sharing Boat: Rs.1000 Per person",
-   "(includes Snorkeling equipment, Guide, floating device)",
-   "Snorkeling trip to Elephant Beach by Private Boat: Rs.3500",
-   "(includes private boat, Snorkeling equipment, Guide, floating device)",
-   "Sea Walk : Sea bed walking: 3000",
-   "Kayaking : Rs.2700",
-   "Scuba Diving : PADI Certified Discover Scuba Diving in the best Dive Centre of Havelock :",
-   "Rs.2500 (includes Shot training , Fully Guided Discover Scuba Dive ,Free Underwater Photographs) for Discover Scuba small Dive ( approximately 20 Min in Water )",
-   "Rs.3500 (includes training , Fully Guided Discover Scuba Dive ,Free Underwater Photographs ) for Discover Scuba Big Dive ( approximately 1 hr in water )",
-   "Self-Drive 2 Wheeler : Available on Hire ( Rate varies and is offered only on date of arrival in Havelock )"
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest.",
+   "Ferry tickets, entry tickets and permits are charged for children above 3 years.",
+   "Rates are for Indian nationals. A peak-season surcharge applies from 15 December to 15 January.",
+   "Any change in government taxes or hotel tariffs will be informed before the booking is confirmed.",
+   "Optional activities at your own cost: scuba diving, snorkelling, sea walk, glass-bottom boat and jet ski."
   ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 07 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -662,8 +683,8 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Radhakrishna Resort - 2 Star - Havelock Island",
-     "Hotel Shine View - 3 Star - Port Blair"
+     "2 Star hotel in Havelock Island (or similar)",
+     "3 Star hotel in Port Blair (or similar)"
     ],
     "price": 22000,
     "oldPrice": 24000
@@ -671,8 +692,8 @@
    {
     "name": "Super Deluxe Package",
     "hotels": [
-     "Havelock Holiday Beach Resort - 3 Star - Havelock Island",
-     "Seagull Hotel - 3 Star - Port Blair"
+     "3 Star hotel in Havelock Island (or similar)",
+     "3 Star hotel in Port Blair (or similar)"
     ],
     "price": 24000,
     "oldPrice": 26000
@@ -680,8 +701,8 @@
    {
     "name": "Premium Package",
     "hotels": [
-     "Symphony Palms Beach Resort - 4 Star - Havelock Island",
-     "Keys Select Hotel Aqua Green - 4 Star - Port Blair"
+     "4 Star hotel in Havelock Island (or similar)",
+     "4 Star hotel in Port Blair (or similar)"
     ],
     "price": 37000,
     "oldPrice": 38000
@@ -690,47 +711,47 @@
  },
  "ladakh-ex-srinagar-special-customised": {
   "duration": "7 Nights/ 8 Days",
-  "description": "Ladakh has several places to visit that include the magnificence of Ladakh in tourism industry. A few of the places to stopover and breathe in Ladakh are - Nubra Valley Ladakh, Magnetic Hill Ladakh, Shanti Stupa, Tsomoriri Lake Ladakh, Leh Palace, Thiksey Monastery Ladakh, Pangong Lake Ladakh, Suru Valley Ladakh, Shey Palace Ladakh etc. Ladakh is well known for these places and tourism and from across the world lots of tourists come to visit Ladakh.",
+  "description": "The classic overland route into Ladakh, starting in Srinagar. Cross Sonmarg, Drass and Kargil, see the moonland of Lamayuru, drive over Khardung La to the sand dunes of Nubra and the border village of Turtuk, and watch Pangong Lake change colour before ending in Leh.",
   "itinerary": [
    {
-    "title": "SRINAGAR ARRIVAL",
+    "title": "Arrival in Srinagar",
     "meals": "Dinner",
-    "text": "Pick up from Airport and Check in to Hotel in Srinagar. Evening leisure. Overnight Stay at Srinagar."
+    "text": "Pick-up from Srinagar airport and check-in at your hotel. Evening at leisure. Overnight in Srinagar."
    },
    {
-    "title": "Srinagar - Kargil ( 244 kms - apprx 6 hrs drive)",
-    "meals": "Breakfast & Dinner",
-    "text": "Early morning depart for Kargil. En-route visit: Sonmarg, Drass (The second coldest inhibited place in the world) & Kargil War Memorial. Arrive in Kargil by Late Afternoon. After Some rest we proceed to Hunderman that’s on border to Pakistan to witness life of the villagers of the Aryan Valley (subject to time & Authorization). Overnight Stay at Kargil."
+    "title": "Srinagar to Kargil (approx. 244 km, 6 hrs)",
+    "meals": "Breakfast + Dinner",
+    "text": "An early start for Kargil via Sonmarg and Drass – one of the coldest inhabited places in the world – with a stop at the Kargil War Memorial. Subject to time and permission, visit Hundarman border village in the afternoon. Overnight in Kargil."
    },
    {
-    "title": "Kargil - Lamayaru- Leh (240 Kms- apprx 6/7 hrs drive)",
-    "meals": "Breakfast & Dinner",
-    "text": "Have breakfast and depart for Let. En-route visit the monastery of Mulbekh & Lamayuru . Here we witness the famous Moonland Like Landscape, Namkila & Fatula Passes, Indus Confluence, Magnetic Hill & Gurdwara Patthar Sahib before Reaching leh. Overnight Stay at Leh. Guest Who want to do rafting can Request for this day (Charges will apply , to be reconfirmed 15 days prior )"
+    "title": "Kargil to Leh via Lamayuru (approx. 240 km, 6–7 hrs)",
+    "meals": "Breakfast + Dinner",
+    "text": "Drive to Leh visiting Mulbekh and Lamayuru monasteries and the 'Moonland' landscape, crossing Namika La and Fotu La, and stopping at the Indus–Zanskar confluence, Magnetic Hill and Gurudwara Pathar Sahib. River rafting can be added on request (extra cost, confirm 15 days ahead). Overnight in Leh."
    },
    {
-    "title": "Leh - Nubra Valley (130 kms- apprx 5 hrs drive)",
-    "meals": "Breakfast & Dinner",
-    "text": "After having breakfast, drive to Nubra Valley via Khardong Pass. Khardoong La is the Highest Motorable Road in the World & the Pass also has a small Cafeteria which boast itself as the highest Cafeteria in the world. We Arrive in Nubra by Early Afternoon. After Some Relaxation in our Rooms we Proceed to Hunder Sand Dunes and Enjoy and Exciting Camel Safari (Own Arrangement)."
+    "title": "Leh to Nubra Valley via Khardung La (approx. 130 km, 5 hrs)",
+    "meals": "Breakfast + Dinner",
+    "text": "Cross Khardung La, one of the highest motorable passes in the world, and reach Nubra by early afternoon. Later visit the Hunder sand dunes; the double-hump camel ride is at your own cost. Overnight in Nubra."
    },
    {
-    "title": "Nubra- Turtuk & Pakistan Border",
-    "meals": "Breakfast & Dinner",
-    "text": "Have breakfast at leisure and then proceed to Turtuk Village (opened for tourist from 2010) is a place Annexed by India only after the 1971 war, the village of Turtuk is one of the only Balti villages in India and lies right next to the LOC. We will visit the Zero Point where the indian Army has set up a viewing Point to see Pakistan Side. On clear days you can have glimpse of K2 mountain peak located across the border in Pakistan , you may also be able to see the Pakistan Posts . After a quick visit to this village and a Royal House we return to Hunder . Overnight Stay at Nubra Valley"
+    "title": "Turtuk Village & Border Viewpoint",
+    "meals": "Breakfast + Dinner",
+    "text": "Day trip to Turtuk, a Balti village that became part of India in 1971 and opened to visitors in 2010. Visit the Army viewpoint near the Line of Control – on clear days you can see towards K2 – and the old royal house, then return to Hunder. Overnight in Nubra."
    },
    {
-    "title": "Pangong Lake (160 kms- apprx 6 hrs drive)",
-    "meals": "Breakfast & Dinner",
-    "text": "After having breakfast, we depart for Pangong Lake. En-route have stop over in the Deskit Market, Deskit Gompa (Monastery). Later we depart towards Pangong Lake (14,500ft), through Shyok/ Wari La. We will arrive @ Pangong by Late Afternoon. Evening is spent around Pangong Lake and exploring the Area. Overnight Stay at Pangong."
+    "title": "Nubra to Pangong Lake (approx. 160 km, 6 hrs)",
+    "meals": "Breakfast + Dinner",
+    "text": "Stop at Diskit market and monastery, then drive via the Shyok route to Pangong Lake (about 14,500 ft), arriving by late afternoon. Spend the evening by the lake. Overnight at Pangong."
    },
    {
-    "title": "Pangong - Karu- Leh",
-    "meals": "Breakfast & Dinner",
-    "text": "After Breakfast Proceed to Leh. En route we can take a short halt at Changla Pass to enjoy a cup of hot steaming tea. En Route visit Shey Palace, Thiksey Monasteries , Sindhu Ghat and Rancho School. Evening visit Shanti Stupa, Leh palace & Leh market along with Central Asian Museum .Overnight Stay at Let"
+    "title": "Pangong to Leh via Chang La",
+    "meals": "Breakfast + Dinner",
+    "text": "Return to Leh over Chang La with a tea stop at the pass, visiting Shey Palace, Thiksey Monastery, Sindhu Ghat and the 'Rancho' school on the way. In the evening see Shanti Stupa, Leh Palace and Leh market. Overnight in Leh."
    },
    {
-    "title": "Leh Airport Departure",
+    "title": "Departure from Leh",
     "meals": "Breakfast",
-    "text": "Have breakfast and get transferred to Leh Airport to board your flight for hometown."
+    "text": "After breakfast, transfer to Leh airport for your flight home."
    }
   ],
   "inclusions": [
@@ -750,14 +771,18 @@
    "GST of 5 %"
   ],
   "notes": [
-   "The above cost is based on 4 Adults Travelling together"
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest."
   ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 07 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -775,37 +800,37 @@
  },
  "golden-himachal-tour": {
   "duration": "5 Nights/ 6 Days",
-  "description": "The all-embracing Himalayas are an apt metaphor for the lives and cultures that it assimilates. Be it the formidable and hard-to-miss Northerners, the affable and warm Buddha followers, or the Tibetans who have added more diversity to our land with their presence, there's home for everyone in the Himalayas. Amritsar is steeped in history, while Dharamshala witnesses history in the making as Tibetans work towards reclaiming their motherland and liberty someday. And a myriad hills, streams, and meadows stand witness to the lives of its inhabitants.",
+  "description": "From the Golden Temple to the Dhauladhar range. Begin in Amritsar with the Wagah border ceremony, then move to Dalhousie's colonial charm, the green meadow of Khajjiar ('mini Switzerland') and Dharamshala–McLeodganj, home of the Dalai Lama.",
   "itinerary": [
    {
-    "title": "Amritsar Arrival & Sightseeing",
+    "title": "Arrival in Amritsar & Sightseeing",
     "meals": "Dinner",
-    "text": "Arrive Amritsar in the morning. Check-in at the hotel and proceed for Sightseeing visiting Jallianwala Bagh & Golden Temple then proceed to visit Wagah Border to witness parade and flag lowering ceremony. Overnight stay at the hotel in Amritsar."
+    "text": "Arrive in Amritsar in the morning and check in. Visit Jallianwala Bagh and the Golden Temple, then watch the flag-lowering ceremony at the Wagah border. Overnight in Amritsar."
    },
    {
-    "title": "Amritsar to Dalhousie 4 h 30 min (195 km)",
+    "title": "Amritsar to Dalhousie (approx. 195 km, 4–5 hrs)",
     "meals": "Breakfast + Dinner",
-    "text": "After early breakfast we proceed to Dalhousie. Reach by afternoon and visit Jandhrighat Palace, Subhash Bowli, Bara Pathar, Panjphulla, Subhash Chownk, Satdhara and Old Churches of Dalhousie. Dinner & overnight stay at the hotel in Dalhousie."
+    "text": "Drive to Dalhousie after an early breakfast. In the afternoon see Jandrighat Palace, Subhash Baoli, Panchpula, Satdhara and the old churches. Overnight in Dalhousie."
    },
    {
-    "title": "Dalhousie - Khajjiar 2 hrs (25 km)",
+    "title": "Khajjiar Day Trip (approx. 25 km)",
     "meals": "Breakfast + Dinner",
-    "text": "After Breakfast we proceed for full day excursion to Khajjiar. Khajjiar Lake,Khajji Naga Shrine.Return by evening. Dinner & overnight stay at the hotel Dalhousie."
+    "text": "A full day at Khajjiar – the lake, the open meadow ringed by deodars and the Khajji Nag temple. Return to Dalhousie by evening. Overnight in Dalhousie."
    },
    {
-    "title": "Dalhousie -Dharamshala 3 h 30 min (120 km)",
+    "title": "Dalhousie to Dharamshala (approx. 120 km, 3–4 hrs)",
     "meals": "Breakfast + Dinner",
-    "text": "After Breakfast check out form hotel & proceed to Dharmshala. Evening /free time for Relaxation.Dinner & overnight stay at the hotel in Dharamshala."
+    "text": "Check out after breakfast and drive to Dharamshala. Evening free to relax. Overnight in Dharamshala."
    },
    {
-    "title": "Dharamshala Sightseeing",
+    "title": "Dharamshala & McLeodganj Sightseeing",
     "meals": "Breakfast + Dinner",
-    "text": "After Breakfast we proceed to visit Dalai lama Temple, Bhagsunag waterfall and Temple, Dharamshala Cricket stadium and Dal Lake.Evening Free time for shopping. Dinner & overnight stay at the hotel in Dharamshala."
+    "text": "Visit the Dalai Lama Temple, Bhagsunag temple and waterfall, the HPCA cricket stadium and Dal Lake. Evening free for shopping in McLeodganj. Overnight in Dharamshala."
    },
    {
-    "title": "Dharamshala to Amritsar 4 h 30 min (210 km)",
-    "meals": "Breakfast + Dinner",
-    "text": "After Breakfast check out form hotel & proceed to Amritsar Airport /Railway station for onward journey."
+    "title": "Dharamshala to Amritsar (approx. 210 km, 4–5 hrs) – Departure",
+    "meals": "Breakfast",
+    "text": "Check out after breakfast and drive to Amritsar airport or railway station for your onward journey."
    }
   ],
   "inclusions": [
@@ -828,13 +853,19 @@
    "Entry fees into monuments, parks & gardens.",
    "Any increase in cost beyond our control such as fuel and Airfare increase"
   ],
-  "notes": [],
+  "notes": [
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest."
+  ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 15 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -852,9 +883,9 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Nandini Residency - 3 Star - Dharamshala",
-     "Mongas Hotel - 3 Star - Dalhousie",
-     "Comfort Inn Alstonia - 3 Star - Amritsar"
+     "3 Star hotel in Dharamshala (or similar)",
+     "3 Star hotel in Dalhousie (or similar)",
+     "3 Star hotel in Amritsar (or similar)"
     ],
     "price": 25500,
     "oldPrice": 28000
@@ -862,9 +893,9 @@
    {
     "name": "Premium Package",
     "hotels": [
-     "Spring Valley Resort - 3 Star - Dharamshala",
-     "Grand View - 4 Star - Dalhousie",
-     "Fern Residency - 4 Star - Amritsar"
+     "3 Star hotel in Dharamshala (or similar)",
+     "4 Star hotel in Dalhousie (or similar)",
+     "4 Star hotel in Amritsar (or similar)"
     ],
     "price": 28800,
     "oldPrice": 29500
@@ -873,42 +904,42 @@
  },
  "beautiful-kullu-and-manali-6-nights-and-7-days": {
   "duration": "6 Nights/ 7 Days",
-  "description": "",
+  "description": "Our relaxed Manali plan, with Volvo travel from Delhi and an extra free day in the hills. Explore Manali's temples, play in the snow at Rohtang or Solang, visit Manikaran's hot springs and Kullu, then keep a day just for cafés, walks and shopping.",
   "itinerary": [
    {
-    "title": "Delhi - Manali",
+    "title": "Delhi to Manali by Volvo",
     "meals": "",
-    "text": "Arrival in Delhi by flight or Train. After you reach Delhi go to R.K Ashram Metro Station (Near New Delhi Railway Stationon your own) latest by 5:00 PM. At sharp 5:30 Depart from Delhi to Manali. Travel by overnight Volvo bus from Delhi to Manali (12 - 14 Hours). Manali-is known as \"Valley of the Gods\" and is an ideal place for the one who is in search of both adventure and leisure. Reach Manali next morning at 6 - 8 AM."
+    "text": "Reach Delhi by flight or train and make your own way to the Volvo boarding point near R.K. Ashram Marg metro station by 5:00 PM. The overnight Volvo leaves around 5:30 PM and reaches Manali – the 'Valley of the Gods' – early next morning (12–14 hours)."
    },
    {
-    "title": "Manali Arrival (Local Sightseeing)",
+    "title": "Manali Arrival & Local Sightseeing",
     "meals": "Dinner",
-    "text": "On arrival at Manali, our driver will pick you up and transfer to the hotel. Check in at the hotel, freshen up and enjoy leisure time at the comfort of your room. Later enjoy the city tour visiting to some of the prominent spots and attractions including Hadimba Devi Temple also called Dhungri Temple, Manu Temple, Shiv Temple ,Club House ,Tibetan Monastery and Vashisth Village. Dinner and Overnight stay will be at the hotel in Manali."
+    "text": "Our driver picks you up in Manali and takes you to the hotel. Rest a while, then visit Hadimba Devi (Dhungri) Temple, Manu Temple, Shiv Temple, the Club House, the Tibetan Monastery and Vashisht village. Dinner and overnight in Manali."
    },
    {
-    "title": "Manali (Full day Trip to Rohtang Pass/ Snow Point )",
+    "title": "Rohtang Pass / Snow Point Excursion",
     "meals": "Breakfast + Dinner",
-    "text": "Rohtang Pass Sightseeing by Own Cost or by us if Available Permit - Pay on the spot according Union rate Enjoy the morning breakfast at the hotel and later get ready for an excursion to visit Kothi Gorge, Marhi, Gulaba. Rothang Pass is outstandingly beautiful and is an ideal spot to view the majestic snow covered Himalayas, serene natural surrounding, pristine lake and fairy white snow round the year. Return back to the hotel on time for dinner and overnight stay. If Rohtang Pass is closed will take you to Solang valley. Kindly Note: National Green Tribunal is allowing only limited vehicle to Rohtang pass per day. So Rohtang Pass/ Snow Point Sightseeing by Own Cost or By us if Available Permit - Pay on the spot according Union rate"
+    "text": "After breakfast, head for the snow via Kothi Gorge, Marhi and Gulaba. Entry to Rohtang Pass depends on a limited daily government permit, so this visit is at your own cost or arranged by us when a permit is available; local union vehicle charges are paid on the spot. If Rohtang is closed, we go to Solang Valley instead. Dinner and overnight in Manali."
    },
    {
-    "title": "Manali (Full Day Trip to Kullu( 45Kms) Manikaran ( 80Kms )",
+    "title": "Kullu & Manikaran Day Trip",
     "meals": "Breakfast + Dinner",
-    "text": "Enjoy the morning breakfast at the hotel and later get ready for an excursion to visit Manikaran. Manikaran has the World’s hottest Suplhur Spring Waters ,Parvati River, and is a holy place for Hindus & Sikhs alike. Return back to Kullu town enroute visiting the Kasol valley, Rafting in the Beas River, Angora Farm ,Vaishnodevi Temple & famous Kullu Shawl Industry. Drive back to Manali by evening. Overnight stay at the Hotel in Manali."
+    "text": "Drive to Manikaran, famous for its hot sulphur springs on the Parvati river and its gurudwara and temples. On the way back see Kasol, the Kullu shawl factories, Angora rabbit farm and Vaishno Devi temple; river rafting on the Beas is optional. Return to Manali for dinner and overnight."
    },
    {
-    "title": "Manali- Free for leisure No Cab",
+    "title": "Manali – Free Day (no cab)",
     "meals": "Breakfast + Dinner",
-    "text": "Have breakfast and enjoy the day at leisure or explore the town on your own. Dinner and overnight stay at the hotel"
+    "text": "A day at leisure – stroll through Old Manali, sit in a riverside café or shop on Mall Road at your own pace. Dinner and overnight in Manali."
    },
    {
-    "title": "Manali - Delhi Departure",
+    "title": "Manali to Delhi by Volvo",
     "meals": "Breakfast",
-    "text": "Morning enjoy the breakfast and check out from the hotel at 12 noon (Luggage can be kept at reception or bell desk. You can visit Mall road (On your own- you can take local taxis) and enjoy shopping antiques, shawls and handicrafts. Evening boardthevolvo from Manali at 4.00 PM and proceed towards Delhi. Overnight Journey."
+    "text": "Check out by noon after breakfast (your luggage can stay at the reception). Spend the afternoon shopping on Mall Road for shawls and handicrafts, then board the evening Volvo (around 4:00 PM) for an overnight journey to Delhi."
    },
    {
-    "title": "Arrival in Delhi- Tour Ends",
+    "title": "Arrival in Delhi – Tour Ends",
     "meals": "",
-    "text": "Arrival at Delhi in Morning , the glorious tour to the heavenly Manali comes to an end…"
+    "text": "Reach Delhi in the morning. Your Manali holiday ends here."
    }
   ],
   "inclusions": [
@@ -946,14 +977,19 @@
    "Anything not mentioned in the inclusions"
   ],
   "notes": [
-   "The above cost is not valid for Long weekend, Diwali & Christmas - New Year Season. Please contact us for the best rates for the same."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest.",
+   "Volvo seats are confirmed subject to availability; boarding points and timings are shared before travel."
   ],
   "paymentPolicy": [
    "30% of the total tour amount to be paid at the time of initial booking",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 07 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure - 30 % of tour cost",
    "29-16 days prior to departure - 60 % of tour cost",
@@ -971,8 +1007,8 @@
    {
     "name": "Standard Package",
     "hotels": [
-     "New Harmony Inn - 2 Star - Manali",
-     "Suraj Cottage - 2 Star - Manali"
+     "2 Star hotel in Manali (or similar)",
+     "2 Star hotel in Manali (or similar)"
     ],
     "price": 8500,
     "oldPrice": 10000
@@ -980,8 +1016,8 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Himgiri Hotel - 3 Star - Manali",
-     "Keylinga Inn - 3 Star - Manali"
+     "3 Star hotel in Manali (or similar)",
+     "3 Star hotel in Manali (or similar)"
     ],
     "price": 9800,
     "oldPrice": 10950
@@ -989,8 +1025,8 @@
    {
     "name": "Super Deluxe Package",
     "hotels": [
-     "Rohtang Heights - 3 Star - Manali",
-     "Maple Retreat - 3 Star - Manali"
+     "3 Star hotel in Manali (or similar)",
+     "3 Star hotel in Manali (or similar)"
     ],
     "price": 14500,
     "oldPrice": 16000
@@ -998,7 +1034,7 @@
    {
     "name": "Premium Package",
     "hotels": [
-     "River Country Resort - 4 Star - Manali"
+     "4 Star hotel in Manali (or similar)"
     ],
     "price": 16500,
     "oldPrice": 18200
@@ -1007,32 +1043,32 @@
  },
  "magic-of-thailand": {
   "duration": "4 Nights/ 5 Days",
-  "description": "Experience the Magic of Thailand: Bangkok & Pattaya Tour Package\n\nPlunge on an unforgettable journey to two of Thailand's most vibrant destinations – Bangkok and Pattaya. Our meticulously crafted tour package offers an immersive experience, combining the rich cultural heritage of Bangkok with the exotic beaches and thrilling activities of Pattaya. Whether you're a history buff, a beach lover, or an adventure seeker, this tour has something for everyone.",
+  "description": "Thailand's two most-loved stops in five days. Spend sunny days on Coral Island and lively nights in Pattaya, then switch to Bangkok for gold-filled temples, markets and malls. Hotels with breakfast, airport and intercity transfers, the Coral Island trip with lunch and the Bangkok city tour are included.",
   "itinerary": [
    {
-    "title": "Arrival in Thailand",
+    "title": "Arrival in Bangkok – Transfer to Pattaya",
     "meals": "",
-    "text": "Arrive at Bangkok Airport. Sit back in the coach and enjoy your drive towards Pattaya. Check-in at the hotel and free time to relax. Overnight stay at the Hotel in Pattaya."
+    "text": "Land at Bangkok airport and drive to Pattaya. Check in and relax. Overnight in Pattaya."
    },
    {
-    "title": "Pattaya- Coral Island Tour with Lunch",
-    "meals": "Breakfast- Lunch",
-    "text": "Have sumptuous breakfast and get set to enjoy your day at Coral Island. You can enjoy various watersports activities being on island or enjoy your time at leisure. Return to Hotel by evening. Later you can explore the alluring nightlife of Pattaya which offers various nightclubs, bars, discotheques and cocktail lounges."
+    "title": "Coral Island Tour with Lunch",
+    "meals": "Breakfast + Lunch",
+    "text": "Speedboat to Coral Island for a day of sun, sea and optional water sports, with lunch included. Back at the hotel by evening; later explore Pattaya's famous nightlife. Overnight in Pattaya."
    },
    {
-    "title": "Pattaya- Bangkok",
+    "title": "Pattaya to Bangkok",
     "meals": "Breakfast",
-    "text": "Have breakfast and check-out of the hotel & get transferred to Bangkok. Rest of the day is at leisure or to explore the town on your own."
+    "text": "Check out after breakfast and transfer to Bangkok. The rest of the day is free for shopping or exploring. Overnight in Bangkok."
    },
    {
-    "title": "Bangkok City Tour",
+    "title": "Bangkok City & Temple Tour",
     "meals": "Breakfast",
-    "text": "Have breakfast and enjoy city tour driving through the hustle and bustle of the Bangkok city. Explore the opportunity to visit the Golden Buddha Temple (Wat Tri Mit) which is the world’s largest Gold Buddha, Marble Temple & Gem Gallery. Overnight stay at the hotel in Bangkok."
+    "text": "A city tour through Bangkok with visits to Wat Traimit, home of the giant Golden Buddha, and the Marble Temple, plus a gem gallery. Overnight in Bangkok."
    },
    {
-    "title": "Bangkok Departure",
+    "title": "Departure from Bangkok",
     "meals": "Breakfast",
-    "text": "Post breakfast we will check-out of the hotel and get transferred to BKK Airport to board flight for home."
+    "text": "Check out after breakfast and transfer to Bangkok airport for your flight home."
    }
   ],
   "inclusions": [
@@ -1056,19 +1092,19 @@
    "Any other services not mentioned in the inclusions."
   ],
   "notes": [
-   "The package price is valid for a minimum 02 PAX travelling together",
-   "All tours and sightseeing will be on SIC basis. (Shared Bus/ Coach)",
-   "Confirmations of hotels are subject to availability. Alternate accommodation of same grade will be provided in case of non-availability of the above-mentioned hotel(s)",
-   "Check-in & Check-out time will be as per the hotel’s policy. Provisions for early check-in or late check-out will be subject to hotel’s room availability",
-   "Any breakage/ damage to hotel / bus property shall be paid directly at the hotel.",
-   "We hold the right to change the tour itinerary based on the circumstances considering the smooth functioning and safety of the tour participants."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Tours and transfers are on a shared (SIC) basis unless mentioned otherwise.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Any damage to hotel or vehicle property is to be paid directly by the guest.",
+   "We may change the order of the itinerary when needed for the smooth running and safety of the tour."
   ],
   "paymentPolicy": [
    "30% of the total tour amount OR INR 10000 which ever is higher to be paid at the time of initial booking (Non- Refundable & Non- transferable)",
    "Another 50 % to be paid 20 days prior to the departure date",
    "Another 20 % to be paid 10 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure – Initial Booking Amount",
    "29- 15 days prior to departure - 60 % of tour cost will be charges as penalty",
@@ -1085,8 +1121,8 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Boutique Hotel Pattaya - 3 Star - Pattaya",
-     "Euro Grande - 3 Star - Bangkok"
+     "3 Star hotel in Pattaya (or similar)",
+     "3 Star hotel in Bangkok (or similar)"
     ],
     "price": 15000,
     "oldPrice": 18000
@@ -1095,52 +1131,52 @@
  },
  "malaysia-langkawi-island-kuala-lumpur": {
   "duration": "6 Nights/ 7 Days",
-  "description": "",
+  "description": "Island life and big-city lights. Spend three nights in Langkawi with the SkyCab cable car, Sky Bridge and an island-hopping trip with eagle feeding, then fly to Kuala Lumpur for the Petronas Twin Towers, Batu Caves and a cable-car ride up to Genting Highlands.",
   "itinerary": [
    {
     "title": "Arrival in Langkawi",
     "meals": "",
-    "text": "Arrive at Langkawi International Airport. Sit back in your vehicle and proceed to the hotel for check-in. Rest of the day at leisure or to explore on your own. Overnight stay at the Hotel."
+    "text": "Arrive at Langkawi airport and transfer to your hotel. Rest of the day at leisure. Overnight in Langkawi."
    },
    {
-    "title": "Langkawi Sightseeing",
-    "meals": "BreakFast",
-    "text": "Have breakfast and get ready to enjoy the island & City tour of Langkawi. Visit Cable Car Ride with Skybridge, Crocodile Farm, Oriental Village, enjoy various water sports Evening enjoy shopping at local market. Overnight stay at the hotel in Singapore."
-   },
-   {
-    "title": "Langkawi Island Hopping Tour",
+    "title": "Langkawi Island & City Tour",
     "meals": "Breakfast",
-    "text": "Have breakfast at the Hotel and depart for excursion for island hopping tour which includes wonderful scenic islands and mesmerizing spots, Eagle feeding etc. Overnight stay at the Hotel in Langkawi"
+    "text": "Ride the SkyCab cable car to the Sky Bridge, then visit the crocodile farm and Oriental Village. Water sports are optional, and the evening is free for the local market. Overnight in Langkawi."
    },
    {
-    "title": "Langkawi to Kuala Lampur",
+    "title": "Langkawi Island Hopping",
     "meals": "Breakfast",
-    "text": "Have breakfast and get transferred to Airport to board domestic flight for Kuala Lampur. On arrival at Kuala Lampur our representative will pick you from the Airport and assist you to check-in at the Hotel. Rest of the day is free to relax or explore the town on your own."
+    "text": "A boat trip around Langkawi's islands – lakes, quiet beaches and eagle feeding on the way. Overnight in Langkawi."
    },
    {
-    "title": "Kuala Lampur",
+    "title": "Langkawi to Kuala Lumpur",
     "meals": "Breakfast",
-    "text": "Have sumptuous breakfast at the hotel and enjoy local sightseeing of Kuala Lampur visiting National Monument, the National Museum (tickets not included), National Mosque, The iconic Petronas Twin Towers etc. Overnight stay at the hotel in Kuala Lampur."
+    "text": "Transfer to the airport for your domestic flight to Kuala Lumpur. Our representative meets you there and takes you to the hotel. Overnight in Kuala Lumpur."
    },
    {
-    "title": "Kuala Lampur – Batu Caves- Genting Highland",
-    "meals": "Breaskfast",
-    "text": "Have breakfast at the hotel and depart for full day excursion to Genting Highland which is one of the most beautiful and famous resort and casino destination in Malaysia. En-route visit Batu Caves and temple. Later fly to the top by Cable Car. Enjoy activities like shopping, dining, gaming, leisure etc. Evening return by Cable Car and proceed to Kuala Lampur. Overnight stay at the Hotel in Kuala Lampur."
+    "title": "Kuala Lumpur City Tour",
+    "meals": "Breakfast",
+    "text": "See the National Monument, National Museum (tickets not included), National Mosque and the Petronas Twin Towers. Overnight in Kuala Lumpur."
    },
    {
-    "title": "Kuala Lampur Departure",
-    "meals": "",
-    "text": "Have breakfast and check-out of the hotel. Get transferred to Airport to board flight for home."
+    "title": "Batu Caves & Genting Highlands",
+    "meals": "Breakfast",
+    "text": "Visit the temple caves at Batu, then take the cable car up to Genting Highlands for shopping, dining and the resort's attractions. Return to Kuala Lumpur in the evening. Overnight in Kuala Lumpur."
+   },
+   {
+    "title": "Departure from Kuala Lumpur",
+    "meals": "Breakfast",
+    "text": "Check out after breakfast and transfer to the airport for your flight home."
    }
   ],
   "inclusions": [
    "03 Nights Accommodation in Langkawi Island",
-   "03 Nights Accomodation in Kuala Lampur",
+   "03 Nights Accomodation in Kuala Lumpur",
    "Buffet breakfast in the hotels as mentioned in the itinerary",
    "Langkawi Half Day City Tour on SIC",
    "Langkawi Island hopping tour",
-   "Transfer From Langkawi Hotel to Langkawi Airport & Kuala Lampir Airport to Kuala Lampur Hotel",
-   "Kuala Lampur half day city tour",
+   "Transfer From Langkawi Hotel to Langkawi Airport & Kuala Lampir Airport to Kuala Lumpur Hotel",
+   "Kuala Lumpur half day city tour",
    "Genting Highland trip with Batu Caves (Included bothway cable car)",
    "VISA- Single entry tourist",
    "Assistance of {brand} local co-ordinator throughout the tour",
@@ -1157,19 +1193,19 @@
    "Any other services not mentioned in the inclusions."
   ],
   "notes": [
-   "The package price is valid for a minimum 02 PAX travelling together",
-   "All tours and sightseeing will be on SIC basis. (Shared Bus/ Coach)",
-   "Confirmations of hotels are subject to availability. Alternate accommodation of same grade will be provided in case of non-availability of the above-mentioned hotel(s)",
-   "Check-in & Check-out time will be as per the hotel’s policy. Provisions for early check-in or late check-out will be subject to hotel’s room availability & extra charges",
-   "Any breakage/ damage to hotel / bus property shall be paid directly at the hotel.",
-   "We hold the right to change the tour itinerary based on the circumstances considering the smooth functioning and safety of the tour participants."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Tours and transfers are on a shared (SIC) basis unless mentioned otherwise.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Any damage to hotel or vehicle property is to be paid directly by the guest.",
+   "We may change the order of the itinerary when needed for the smooth running and safety of the tour."
   ],
   "paymentPolicy": [
    "30% of the total tour amount OR INR 10000 which ever is higher to be paid at the time of initial booking (Non- Refundable & Non- transferable)",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 15 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure – Initial Booking Amount",
    "29- 15 days prior to departure - 60 % of tour cost will be charges as penalty",
@@ -1186,8 +1222,8 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "ibis Styles Kuala Lumpur Fraser Business Park - 3 Star - Kuala Lampur",
-     "Bella Vista Waterfront Langkawi - 3 Star - Langkawi"
+     "3 Star hotel in Kuala Lumpur (or similar)",
+     "3 Star hotel in Langkawi (or similar)"
     ],
     "price": 29000,
     "oldPrice": 32000
@@ -1196,42 +1232,42 @@
  },
  "srilanka-splendid": {
   "duration": "6 Nights/ 7 Days",
-  "description": "",
+  "description": "Sri Lanka's highlights in one week – baby elephants at Pinnawala, the Temple of the Tooth in Kandy, tea country and waterfalls around Nuwara Eliya, golden beaches and turtles in Bentota, and a final day of sightseeing and shopping in Colombo.",
   "itinerary": [
    {
-    "title": "Arrival in Colombo – Kandy",
+    "title": "Arrival in Colombo – Transfer to Kandy",
     "meals": "",
-    "text": "Arrive at Colombo Bandaranaike International Airport, meet our representative and get transferred to Kandy ( 135 kms apprx. 3 hrs 30 mins drive). On the way to Kandy visit the popular Pinnawela Elephant Orphanage- it’s a nursery and captive breeding ground for wild Asian elephants."
+    "text": "We meet you at Colombo airport and drive to Kandy (about 135 km, 3.5 hours), stopping at the Pinnawala Elephant Orphanage on the way. Overnight in Kandy."
    },
    {
     "title": "Kandy Sightseeing",
     "meals": "Breakfast",
-    "text": "Enjoy sumptuous breakfast at the hotel and get ready to enjoy sightseeing tour of this beautiful city situated on plateau surrounded by mountains. Visit the ancient Sigiriya Rock Fortress built in the 5th Century, Temple of the Tooth Relic, , Kandy Lake, Peradeniya Botanical Gardens, Udawattekele Sanctuary etc. Return to the hotel in the evening to enjoy cultural show. Overnight stay at the Hotel in Kandy."
+    "text": "Explore Kandy – the Temple of the Sacred Tooth Relic, Kandy Lake, the Peradeniya Botanical Gardens and Udawattakele forest – with an optional visit to Sigiriya Rock Fortress. Cultural dance show in the evening. Overnight in Kandy."
    },
    {
-    "title": "Kandy- Nuwara Eliya (75 kms – 2 h & 30 min drive)",
+    "title": "Kandy to Nuwara Eliya (approx. 75 km, 2.5 hrs)",
     "meals": "Breakfast",
-    "text": "Have breakfast as we depart for Nuwara Eliya, visit the famous Ramboda Waterfalls en-route. On arrival, check-in at the hotel and free time to relax . Then proceed for sightseeing of Nuwara Eliya. Return to hotel by evening. Overnight stay at the Hotel."
+    "text": "Drive into tea country, stopping at Ramboda Falls. After check-in, see Nuwara Eliya town, its lake and tea estates. Overnight in Nuwara Eliya."
    },
    {
-    "title": "Nuwara Eliya – Bentota (223 kms- apprx 6 hrs drive)",
+    "title": "Nuwara Eliya to Bentota (approx. 223 km, 6 hrs)",
     "meals": "Breakfast",
-    "text": "Have breakfast and get transferred to Bentota. Visit Kitulgala- a small town in the west of Sri Lanka. It is in the wet zone rain forest, You can enjoy white water rafting in the beautiful river. Reach Bentota by evening and check-in at the hotel.Overnight stay at the hotel in Bentota."
+    "text": "Head down to the coast via Kitulgala, where white-water rafting is optional. Reach Bentota by evening. Overnight in Bentota."
    },
    {
     "title": "Bentota Sightseeing",
     "meals": "Breakfast",
-    "text": "Have sumptuous breakfast at the hotel and enjoy the day exploring the beautiful beach destination. Visit Ventura beach, Kande Viharaya Temple, Kosgoda Sea Turtle Conservation Project, Bentota Lake, etc. You can also enjoy various watersports activities. Overnight stay at the Hotel"
+    "text": "A beach day – Bentota beach, Kande Vihara temple, the Kosgoda turtle hatchery and a boat ride on the Bentota river, with water sports if you like. Overnight in Bentota."
    },
    {
-    "title": "Bentota- Colombo (82 kms- 1h & 30 mins drive)",
+    "title": "Bentota to Colombo (approx. 82 km, 1.5 hrs)",
     "meals": "Breakfast",
-    "text": "Have early breakfast and get transferred to Colombo. Enjoy sightseeing tour of Colombo city visiting Independence Hall, Independence Square, Galle Face Green, Old Parliament Building, Viharamaha devi Park, National Museum, Fort district, etc. You can go for shopping at famous markets such as Beverly Street, Odel, House of Fashion, Majestic City, etc. Overnight stay at the Hotel."
+    "text": "Drive to Colombo for a city tour – Independence Square, Galle Face Green, the old Parliament, Viharamahadevi Park, the National Museum and the Fort area – then shop at Odel, House of Fashion or Majestic City. Overnight in Colombo."
    },
    {
-    "title": "Colombo Departure",
+    "title": "Departure from Colombo",
     "meals": "Breakfast",
-    "text": "Have breakfast and get transferred to Colombo Airport to board flight for home/ onward journey."
+    "text": "Transfer to Colombo airport after breakfast for your flight home."
    }
   ],
   "inclusions": [
@@ -1255,19 +1291,19 @@
    "Peak Season surcharges"
   ],
   "notes": [
-   "The package price is valid for a minimum 02 PAX travelling together",
-   "Confirmations of hotels are subject to availability. Alternate accommodation of same grade will be provided in case of non-availability of the above-mentioned hotel(s)",
-   "The rooms provided are of base category in the mentioned hotels",
-   "Check-in & Check-out time will be as per the hotel’s policy. Provisions for early check-in or late check-out will be subject to hotel’s room availability & extra charges",
-   "Any breakage/ damage to hotel / bus property shall be paid directly at the hotel.",
-   "We hold the right to change the tour itinerary based on the circumstances considering the smooth functioning and safety of the tour participants."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Tours and transfers are on a shared (SIC) basis unless mentioned otherwise.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Any damage to hotel or vehicle property is to be paid directly by the guest.",
+   "We may change the order of the itinerary when needed for the smooth running and safety of the tour."
   ],
   "paymentPolicy": [
    "30% of the total tour amount OR INR 10000 which ever is higher to be paid at the time of initial booking (Non- Refundable & Non- transferable)",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 15 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure – Initial Booking Amount",
    "29- 15 days prior to departure - 60 % of tour cost will be charges as penalty",
@@ -1284,10 +1320,10 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Berjaya Hotel Colombo - 3 Star - Colombo",
-     "Rockside Beach Resort - 3 Star - Bentota",
-     "Queens Hotel - 3 Star - Kandy",
-     "Tea Bush Hotel Nuwara Eliya - 3 Star - Nuwara Eliya"
+     "3 Star hotel in Colombo (or similar)",
+     "3 Star hotel in Bentota (or similar)",
+     "3 Star hotel in Kandy (or similar)",
+     "3 Star hotel in Nuwara Eliya (or similar)"
     ],
     "price": 39800,
     "oldPrice": 42000
@@ -1296,32 +1332,32 @@
  },
  "super-singapore": {
   "duration": "4 Nights/ 5 Days",
-  "description": "",
+  "description": "Singapore made easy for families. See animals after dark at the Night Safari, take a city tour, spend a full day on Sentosa ending with the Wings of Time show, and enjoy the rides at Universal Studios. Hotel, transfers and entry tickets as listed are included.",
   "itinerary": [
    {
     "title": "Arrival in Singapore – Night Safari",
     "meals": "",
-    "text": "Arrive at Changi Airport. Meet our representative and proceed to your hotel in Singapore . Free time at leisure and to relax. Evening proceed for Night Safari. Overnight stay at the Hotel in Singapore."
+    "text": "Arrive at Changi airport and transfer to your hotel. Rest, then head out in the evening for the Night Safari. Overnight in Singapore."
    },
    {
-    "title": "Singapore- Local Sightseeing",
-    "meals": "BreakFast",
-    "text": "Have breakfast and get ready to enjoy City tour of Singapore. Evening enjoy shopping at local market on your own. Overnight stay at the hotel in Singapore."
-   },
-   {
-    "title": "Singapore- Sentosa",
+    "title": "Singapore City Tour",
     "meals": "Breakfast",
-    "text": "Have breakfast at the Hotel and later proceed for Day excursion to Sentosa Island trip. Enjoy theme parks and a breathtaking aquarium to zip-lines, fake surf and cool beach bars. Start your tour with a cable car ride followed by the Images Of Singapore. Using actors, immersive exhibitions and dramatic light-and-sound effects, Images of Singapore Live resuscitates the nation's history, from humble Malay fishing village to bustling colonial port and beyond. Kids will especially love the Spirit of Singapore Boat Ride, a trippy, high-tech journey that feels just a little Avatar. Proceed to the world famous wax museum - Madam Tussaud‘s and later enjoy the famous evening show in Singapore - Wings Of Time"
+    "text": "A guided city tour of Singapore's landmarks, followed by an evening free for shopping. Overnight in Singapore."
    },
    {
-    "title": "Universal Studios",
+    "title": "Sentosa Island",
     "meals": "Breakfast",
-    "text": "Have breakfast and get ready to explore the thrilling world of movies at Universal Studio. Divided geographically by film-inspired and region-specific architecture and ambience, and themed as a Hollywood backlot, Universal Studios has shows and magnificently designed, simulation-heavy rides dedicated to silver-screen and TV icons. Drink Duff beer, a Homer favorite, in Springville; ride the Hogwarts Express into Diagon Alley; and challenge the host of The Tonight Show to a scavenger hunt. And if you're looking for thrills, Hollywood Rip Ride Rockit and Revenge of the Mummy are two of Orlando's best coasters. Overnight stay at the Hotel in Singapore."
+    "text": "A full day on Sentosa – cable car ride, the Images of Singapore LIVE heritage show, Madame Tussauds wax museum, beaches and attractions – ending with the evening Wings of Time show. Overnight in Singapore."
    },
    {
-    "title": "Singapore Departure",
+    "title": "Universal Studios Singapore",
     "meals": "Breakfast",
-    "text": "Have sumptuous breakfast at the hotel and proceed to Airport to board your flight for home."
+    "text": "A whole day at Universal Studios with movie-themed zones, shows and roller coasters for all ages. Overnight in Singapore."
+   },
+   {
+    "title": "Departure from Singapore",
+    "meals": "Breakfast",
+    "text": "Check out after breakfast and transfer to Changi airport for your flight home."
    }
   ],
   "inclusions": [
@@ -1345,19 +1381,19 @@
    "Any other services not mentioned in the inclusions."
   ],
   "notes": [
-   "The package price is valid for a minimum 02 PAX travelling together",
-   "All tours and sightseeing will be on SIC basis. (Shared Bus/ Coach)",
-   "Confirmations of hotels are subject to availability. Alternate accommodation of same grade will be provided in case of non-availability of the above-mentioned hotel(s)",
-   "Check-in & Check-out time will be as per the hotel’s policy. Provisions for early check-in or late check-out will be subject to hotel’s room availability",
-   "Any breakage/ damage to hotel / bus property shall be paid directly at the hotel.",
-   "We hold the right to change the tour itinerary based on the circumstances considering the smooth functioning and safety of the tour participants."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Tours and transfers are on a shared (SIC) basis unless mentioned otherwise.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Any damage to hotel or vehicle property is to be paid directly by the guest.",
+   "We may change the order of the itinerary when needed for the smooth running and safety of the tour."
   ],
   "paymentPolicy": [
    "30% of the total tour amount OR INR 10000 which ever is higher to be paid at the time of initial booking (Non- Refundable & Non- transferable)",
    "Another 50 % to be paid 20 days prior to the departure date",
    "Another 20 % to be paid 10 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure – Initial Booking Amount",
    "29- 15 days prior to departure - 60 % of tour cost will be charges as penalty",
@@ -1374,7 +1410,7 @@
    {
     "name": "Super Deluxe Package",
     "hotels": [
-     "Hotel Boss - 4 Star - Singapore"
+     "4 Star hotel in Singapore (or similar)"
     ],
     "price": 34950,
     "oldPrice": 38000
@@ -1383,27 +1419,27 @@
  },
  "beach-lovers-srilanka": {
   "duration": "3 Nights/ 4 Days",
-  "description": "",
+  "description": "A short Sri Lankan beach break. Three nights split between the calm sands of Bentota and the city buzz of Colombo, with turtle hatcheries, river safaris, water sports and a Colombo city tour and shopping before you fly home.",
   "itinerary": [
    {
-    "title": "Arrival in Colombo – Bentota (82 kms – apprx 1 h & 30 mins drive)",
+    "title": "Arrival in Colombo – Transfer to Bentota (approx. 82 km)",
     "meals": "",
-    "text": "Arrive at Colombo Bandaranaike International Airport, meet our representative and get transferred to Bentota. Check-in at the hotel and free time at leisure or to explore the near by beaches on your own.Overnight stay at the hotel in Bentota."
+    "text": "We meet you at Colombo airport and drive you to Bentota. Check in and spend the rest of the day on the beach. Overnight in Bentota."
    },
    {
     "title": "Bentota Sightseeing",
     "meals": "Breakfast",
-    "text": "Have sumptuous breakfast at the hotel and enjoy the day exploring the beautiful beach destination. Visit Ventura beach, Kande Viharaya Temple, Kosgoda Sea Turtle Conservation Project, Bentota Lake, etc. You can also enjoy various watersports activities. Overnight stay at the Hotel"
+    "text": "Bentota beach, Kande Vihara temple, the Kosgoda turtle hatchery and a boat ride on the Bentota river, with optional water sports. Overnight in Bentota."
    },
    {
-    "title": "Bentota- Colombo (82 kms- 1h & 30 mins drive)",
+    "title": "Bentota to Colombo (approx. 82 km, 1.5 hrs)",
     "meals": "Breakfast",
-    "text": "Have early breakfast and get transferred to Colombo. Enjoy sightseeing tour of Colombo city visiting Independence Hall, Independence Square, Galle Face Green, Old Parliament Building, Viharamaha devi Park, National Museum, Fort district, etc. You can go for shopping at famous markets such as Beverly Street, Odel, House of Fashion, Majestic City, etc. Overnight stay at the Hotel"
+    "text": "Drive to Colombo for a city tour – Independence Square, Galle Face Green, the old Parliament, Viharamahadevi Park, the National Museum and the Fort area – and time for shopping. Overnight in Colombo."
    },
    {
-    "title": "Colombo Departure",
+    "title": "Departure from Colombo",
     "meals": "Breakfast",
-    "text": "Have breakfast and get transferred to Colombo Airport to board flight for home/ onward journey."
+    "text": "Transfer to Colombo airport after breakfast for your flight home."
    }
   ],
   "inclusions": [
@@ -1425,19 +1461,19 @@
    "Peak Season surcharges"
   ],
   "notes": [
-   "The package price is valid for a minimum 02 PAX travelling together",
-   "Confirmations of hotels are subject to availability. Alternate accommodation of same grade will be provided in case of non-availability of the above-mentioned hotel(s)",
-   "The rooms provided are of base category in the mentioned hotels",
-   "Check-in & Check-out time will be as per the hotel’s policy. Provisions for early check-in or late check-out will be subject to hotel’s room availability & extra charges",
-   "Any breakage/ damage to hotel / bus property shall be paid directly at the hotel.",
-   "We hold the right to change the tour itinerary based on the circumstances considering the smooth functioning and safety of the tour participants."
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Tours and transfers are on a shared (SIC) basis unless mentioned otherwise.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Any damage to hotel or vehicle property is to be paid directly by the guest.",
+   "We may change the order of the itinerary when needed for the smooth running and safety of the tour."
   ],
   "paymentPolicy": [
    "30% of the total tour amount OR INR 10000 which ever is higher to be paid at the time of initial booking (Non- Refundable & Non- transferable)",
    "Another 50 % to be paid 30 days prior to the departure date",
    "Another 20 % to be paid 15 days prior to the departure date"
   ],
-  "cancellationIntro": "In case of any cancellation, {brand} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:",
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
   "cancellationPolicy": [
    "30 or more days prior to departure – Initial Booking Amount",
    "29- 15 days prior to departure - 60 % of tour cost will be charges as penalty",
@@ -1454,8 +1490,8 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Berjaya Hotel Colombo - 3 Star - Colombo",
-     "Rockside Beach Resort - 3 Star - Bentota"
+     "3 Star hotel in Colombo (or similar)",
+     "3 Star hotel in Bentota (or similar)"
     ],
     "price": 20800,
     "oldPrice": 22000
@@ -1468,12 +1504,81 @@
    {
     "name": "Deluxe Package",
     "hotels": [
-     "Hotel White Yak - 3 Star - Darjeeling",
-     "Sai Residency - 3 Star - Gangtok"
+     "3 Star hotel in Darjeeling (or similar)",
+     "3 Star hotel in Gangtok (or similar)"
     ],
     "price": 26500,
     "oldPrice": 28000
    }
+  ],
+  "description": "Tea gardens, toy trains and Kanchenjunga sunrises. See the first light on the world's third-highest peak from Tiger Hill, ride past Batasia Loop, visit monasteries and markets in Gangtok, and drive up to the frozen Tsomgo Lake and Baba Mandir. Above all, enjoy the warm hospitality of the hills.",
+  "itinerary": [
+   {
+    "title": "Arrival at Bagdogra / NJP – Transfer to Darjeeling",
+    "meals": "Dinner",
+    "text": "We meet you at Bagdogra airport or New Jalpaiguri station and drive up through tea gardens to Darjeeling. Evening free to walk around the Mall. Overnight in Darjeeling."
+   },
+   {
+    "title": "Darjeeling Sightseeing",
+    "meals": "Breakfast + Dinner",
+    "text": "Leave around 4 AM for sunrise over Kanchenjunga at Tiger Hill, visiting Ghoom Monastery and Batasia Loop on the way back. After breakfast see the Himalayan Mountaineering Institute, the zoo (closed Thursdays), Tenzing Rock, the Tibetan Refugee Centre (closed Sundays), a tea garden, the ropeway, Japanese Temple and Peace Pagoda. Overnight in Darjeeling."
+   },
+   {
+    "title": "Darjeeling to Gangtok",
+    "meals": "Breakfast + Dinner",
+    "text": "Drive to Gangtok, the capital of Sikkim, through river valleys and the Peshok tea gardens. Overnight in Gangtok."
+   },
+   {
+    "title": "Gangtok Sightseeing",
+    "meals": "Breakfast + Dinner",
+    "text": "Visit Tashi View Point, Ganesh Tok, Hanuman Tok, Banjhakri Falls, Ranka Monastery, the Namgyal Institute of Tibetology and Do-Drul Chorten, plus the handicrafts centre and flower show (some places close on Sundays and government holidays). Evening free on MG Marg. Overnight in Gangtok."
+   },
+   {
+    "title": "Tsomgo Lake & Baba Mandir",
+    "meals": "Breakfast + Dinner",
+    "text": "Day trip (leaving around 9 AM) to Tsomgo Lake at about 12,400 ft and Baba Harbhajan Singh Mandir, returning to Gangtok by evening. Permits are needed – please carry photo ID and passport-size photos. Overnight in Gangtok."
+   },
+   {
+    "title": "Departure via Bagdogra / NJP",
+    "meals": "Breakfast",
+    "text": "Check out after breakfast and drive to Bagdogra airport or NJP station for your journey home."
+   }
+  ],
+  "notes": [
+   "Prices are per person, based on a minimum of 2 adults travelling together.",
+   "Hotels are confirmed subject to availability; if a listed hotel is full we book one of the same category.",
+   "Check-in and check-out times follow each hotel's policy. Early check-in or late check-out depends on room availability.",
+   "Sightseeing may be re-ordered because of weather, road conditions or monument closures, to keep the trip smooth and safe.",
+   "Any cost arising from events beyond our control (landslides, strikes, flight changes, etc.) is payable by the guest.",
+   "Tsomgo Lake and Baba Mandir are restricted areas – carry a photo ID with address and 4 passport-size photos per traveller for permits.",
+   "Hotels in the North-East are graded by location and service rather than official star ratings."
+  ],
+  "cancellationIntro": "Cancellations must be sent to {brand} in writing (email). Charges below apply from the date we receive your cancellation:",
+  "inclusions": [
+   "Meet and assist on arrival at Bagdogra / NJP",
+   "Accommodation as per the chosen package",
+   "Daily breakfast and dinner at the hotel (MAP plan)",
+   "Exclusive non-AC / AC vehicle for all transfers and sightseeing as per itinerary",
+   "Driver allowance, fuel, tolls, parking and inter-state permit charges",
+   "All applicable hotel taxes"
+  ],
+  "exclusions": [
+   "Airfare or train fare",
+   "Activities not listed, such as boating, paragliding, yak or pony rides and river rafting",
+   "Meals, drinks, laundry and personal expenses not listed in inclusions",
+   "GST 5% payable to the Government"
+  ],
+  "paymentPolicy": [
+   "30% of the tour cost at the time of booking",
+   "50% at least 30 days before departure",
+   "Remaining 20% at least 7 days before departure"
+  ],
+  "cancellationPolicy": [
+   "30 days or more before departure – 30% of tour cost",
+   "29 to 16 days before departure – 60% of tour cost",
+   "15 to 8 days before departure – 75% of tour cost",
+   "7 to 3 days before departure – 85% of tour cost",
+   "Within 2 days of departure or no-show – no refund"
   ]
  }
 }

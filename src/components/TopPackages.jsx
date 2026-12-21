@@ -41,14 +41,14 @@ function TiltCard({ p, index }) {
           </motion.div>
         </a>
         <span className="pack-ribbon">{p.duration.split('&')[0].trim()}</span>
-        <span className="pack-index">{String(index + 1).padStart(2, '0')}</span>
+        <span className="pack-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
       </div>
       <div className="pack-body">
-        <h4><a href={url} onClick={go(url)}>{p.title}</a></h4>
+        <h3 className="pack-title"><a href={url} onClick={go(url)}>{p.title}</a></h3>
         <p className="pack-dur"><FiClock /> {p.duration}</p>
-        <h4 className="pack-price">
+        <p className="pack-price">
           Package Starting From <strong>{formatPrice(p.price)}</strong>
-        </h4>
+        </p>
         <motion.a href={url} onClick={go(url)} className="link-btn" whileTap={{ scale: 0.94 }}>
           Book Now
           <motion.span className="btn-arrow" variants={{ hover: { x: 5 } }}><FiArrowRight /></motion.span>

@@ -23,7 +23,7 @@ export default function ImageBox({ src, alt = '', className = '', style, small =
     )
   }
   return (
-    <div className={`img-box img-placeholder ${className}`} style={style} aria-label={alt}>
+    <div className={`img-box img-placeholder ${className}`} style={style} role="img" aria-label={alt || 'Image'}>
       <FiImage />
     </div>
   )

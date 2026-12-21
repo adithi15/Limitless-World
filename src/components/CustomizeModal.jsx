@@ -37,7 +37,7 @@ export default function CustomizeModal({ open, onClose, destination = '' }) {
               Customize your <span>Tour</span>
             </motion.h4>
             <motion.p className="modal-sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }}>
-              Welcome to {brand.name} Holidays 😊<br />
+              Welcome to {brand.name} &amp; Holidays 😊<br />
               We look forward to serve you from our heart{' '}
               <motion.span className="heart" animate={{ scale: [1, 1.3, 1] }} transition={{ duration: 1, repeat: Infinity }}>❤</motion.span>
             </motion.p>

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { brand, enquiryImage } from '../data'
+import { enquiryImage, googleRating } from '../data'
 import SectionTitle from './SectionTitle'
 import TourForm from './TourForm'
 import ImageBox from './ImageBox'
@@ -13,7 +13,7 @@ export default function Enquiry() {
           plain="Where do you want to go for"
           accent="a holiday"
           after="?"
-          sub={`${brand.name} is selling 587+ holiday and family packages to your favourite destinations. Discover, Compare, and Enquire!`}
+          sub="Tell us where and when – our team plans holiday, honeymoon and educational tours across India and abroad, and gets back to you quickly with the best options."
         />
         <div className="enquiry-grid">
           <motion.div className="enquiry-form-card" variants={fadeLeft} {...inView}>
@@ -30,8 +30,8 @@ export default function Enquiry() {
               viewport={{ once: true }}
               transition={{ type: 'spring', stiffness: 200, damping: 12, delay: 0.4 }}
             >
-              <b>587+</b>
-              <span>Holiday Packages</span>
+              <b>{googleRating.rating}★</b>
+              <span>Google Rating</span>
             </motion.div>
           </motion.div>
         </div>

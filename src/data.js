@@ -1,4 +1,3 @@
-import vigoDetails from './packageDetails.json'
 
 // ------------------------------------------------------------------
 //  Saara content yahan hai. Images daalne ke liye:
@@ -10,8 +9,8 @@ import vigoDetails from './packageDetails.json'
 export const brand = {
   name: 'Limitless World',
   logo: '/images/logo.png',
-  // TODO: apna address / phone / email daalo
-  address: 'Your office address here, City - PIN',
+  // Google Business listing wala address (SEO ke liye har jagah same rakho)
+  address: 'G-3, Gopal Vihar, Opp. Shagun Hotel, Navagaon, Dahisar West, Mumbai - 400068',
   phone: '+91 90220 52346',
   phoneLink: '+919022052346',
   whatsapp: '919022052346',
@@ -67,26 +66,27 @@ export const menuPackages = {
 }
 
 export const heroStats = [
-  { label: '11000+ Satisfied Clients', icon: '/images/icons/clients.png' },
-  { label: '70+ Package Tours', icon: '/images/icons/tours.png' },
-  { label: '14 Years of Memories', icon: '/images/icons/years.png' },
-  { label: 'Expert Operator', icon: '/images/icons/operator.png' },
+  // Sirf sahi / verify hone wale numbers rakho
+  { label: '4.9★ Google Rating', icon: '/images/icons/clients.png', href: '/#testimonials' },
+  { label: '40+ Destinations', icon: '/images/icons/tours.png', href: '/#packages' },
+  { label: '9+ Years of Memories', icon: '/images/icons/years.png', href: '/about' },
+  { label: 'Expert Operator', icon: '/images/icons/operator.png', href: '/about' },
 ]
 
 export const whyBook = {
-  intro: 'We provide Luxury holiday experience at affordable price.',
+  intro: 'Comfortable, well-planned holidays at honest prices – handled end to end by our own team.',
   points: [
-    { title: 'Value for Money', text: 'We have exclusive deals with verified hotels & fleet vendors all across India and the World. We maintain the highest level of quality offering full value for your money.' },
-    { title: 'Customer Service', text: 'Our clients are taken utmost care of by our team during the trip. Our follow-up policy ensures that everything is going smoothly and as per the desired plans.' },
-    { title: '24 X 7 Support', text: 'We assign a dedicated trip manager available 24 X 7 at your service.' },
-    { title: 'Indian Food', text: 'Tie-ups with good quality Indian restaurants at foreign locations.' },
+    { title: 'Value for Money', text: 'We work directly with trusted hotels and transport partners across India and abroad, so you get good stays and vehicles without paying extra.' },
+    { title: 'Personal Care', text: 'Our team stays in touch before and during your trip and follows up every day, so plans run smoothly and any issue is sorted quickly.' },
+    { title: '24 x 7 Support', text: 'A dedicated trip coordinator is just a call or WhatsApp away, any time of day.' },
+    { title: 'Indian Food', text: 'On international tours we arrange good Indian restaurants, so you never miss a familiar meal.' },
   ],
 }
 
 export const features = [
-  { title: 'Flexible And Personalized Tours', icon: 'plane', text: 'We offer you a totally flexible and personal service. We offer a personalized experience and your own dedicated Tour Director to show you around.' },
-  { title: 'Safe, Secure And Seamless Travel', icon: 'shield', text: 'We provide our clients with complete peace of mind by delivering the ultimate travel experience. Everyone in your touring party is in safe hands.' },
-  { title: 'Local Expertise And 24/7 Support', icon: 'headset', text: "We'd love to hear from you! It can be about anything - help using the website, a question about our local experts or just a quick call to check we're real." },
+  { title: 'Flexible And Personalized Tours', icon: 'plane', text: 'Every trip can be shaped around you – dates, hotels, pace and budget. Tell us what you like and we plan the rest.' },
+  { title: 'Safe, Secure And Seamless Travel', icon: 'shield', text: 'Verified hotels, experienced drivers and clear plans mean families, couples and student groups travel with complete peace of mind.' },
+  { title: 'Local Expertise And 24/7 Support', icon: 'headset', text: 'From Ladakh to Langkawi, our team knows the routes and is available round the clock – just call or WhatsApp us.' },
 ]
 
 export const topPackages = [
@@ -114,6 +114,26 @@ export const popularTours = [
   { title: 'Goa Budget Trip', route: 'Goa 3 Nights & 4 Days..', price: 5500, image: '' },
   { title: 'Andaman Tour In Budget', route: 'Havelock Island & Port Blair Budget Tour..', price: 22000, image: '' },
   { title: 'Ladakh - Ex Srinagar Special Customised', route: 'Srinagar - Kargil - Leh - Nubra & Pangong..', price: 35000, image: '' },
+]
+
+// ------------------------------------------------------------------
+//  TESTIMONIALS - asli Google reviews (Limitless World & Holidays, Dahisar West)
+//  Naya review add karna ho to is list mein ek line add karo.
+// ------------------------------------------------------------------
+export const googleRating = {
+  rating: 4.9,
+  count: 21,
+  url: 'https://www.google.com/search?q=Limitless+World+%26+Holidays&kgmid=/g/11f0wmcfcm',
+}
+
+export const testimonials = [
+  { name: 'Aakanksha Patil', when: '6 years ago', text: 'Awesome experiences with limitless world..!! They give proper information about your trip in advance,tour manager has perfect knowledge of the places you visit, takes proper care of the people..😊' },
+  { name: 'Vrushali Vartak', when: '8 years ago', text: 'Love to travel with limitless , memorable tour to goa & kashmir' },
+  { name: 'Harshal Churi', when: '6 years ago', text: 'Nice experience. Mount abu trip was amazing.' },
+  { name: 'Rudabhai Daiya', when: '8 years ago', text: 'Awesome tour to leh' },
+  { name: 'Rushiraj Brahmbhatt', when: '9 years ago', text: 'Amazing experience with limitless' },
+  { name: 'Mithila Gaikar', when: '6 years ago', text: 'Limitless Experience!!' },
+  { name: 'Anand Mishra', when: '2 years ago', text: 'Nice experience' },
 ]
 
 export const enquiryImage = '/images/enquiry/kashmir-dal-lake.webp'
@@ -145,72 +165,29 @@ export const slugify = (t) =>
   t.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
 
 export const defaultDetails = {
-  bannerImage: '', // e.g. '/images/darjeeling-banner.jpg'
-  description:
-    'Beaming faces with heart-warming smiles are the hallmark of the natives of Sikkim & Darjeeling. Its mounting hills and deep valleys, sparkling lakes, swathes of tea plantations, spectacular sunrises, and the mighty Kanchenjunga are distinguishing enough. And yet, what will touch you, dear traveller, is the warmth of its people. Be prepared to be surprised as locals smile and greet you wholeheartedly, making you feel at home instantly. With such inviting hosts, a holiday here feels more like a family visit. Come, and discover the true meaning of atithi devo bhava.',
-  gallery: ['', '', '', '', '', ''], // photo paths daalo, e.g. '/images/gallery/1.jpg'
-  itinerary: [
-    { title: 'Arrival Bagdogra Airport/NJP Railway Station to Darjeeling', meals: 'Dinner',
-      text: 'Meet & Greet on arrival at NJP / IXB & transfer to Darjeeling the “Queen of the hill stations”, its name derived from “Dorje-Line” which means the place of “Dorje”, the mystic thunderbolt. After a very scenic drive through the mountains, tea gardens etc, Evening free to explore this hill queen. Overnight stay at hotel.' },
-    { title: 'Darjeeling Sightseeing', meals: 'Breakfast + Dinner',
-      text: 'Early Morning at 04:00 AM visit Tiger Hill, famous for sunrise over Mt. Kanchendzonga, on the way back to visit Ghoom Monastery, Batasia Loop and back to hotel. After breakfast proceed for visit Mix points, covering The Himalayan Mountaineering Institute, PNZ Zoological Park (closed on Thursday) Tenzing Rock, Tibetans Refuge Centre (closed on Sunday), Tea Garden (outer view), Rope way, Japanese Temple, Ava Art Gallery & Peace pagoda. Overnight stay at hotel.' },
-    { title: 'Darjeeling to Gangtok Sightseeing', meals: 'Breakfast + Dinner',
-      text: 'Morning Transfer to Gangtok (5500 Ft) the capital of Sikkim, Sikkim - the Land of the Pristine and un-spoilt natural beauty with alpine landscapes and thick luxuriant forests, rivers and peaceful lakes, via Peshok Tea Gardens. Overnight stay at hotel.' },
-    { title: 'Gangtok Sightseeing', meals: 'Breakfast + Dinner',
-      text: 'After breakfast go for a day sightseeing covering Tashi View Point, Ganesh Tok, Hanuman Tok, Jhakri Water Falls, Ranka Monastery, Research Institute of Tibetology (Closed on Sunday & govt. Holidays), Do-Drul Chorten, Directorate of Handicrafts & Handloom (Closed on Sunday & Govt. Holidays), Flower Show. Evening free for leisure. Overnight stay at hotel.' },
-    { title: 'Tsomgo Lake & Baba Mandir', meals: 'Breakfast + Dinner',
-      text: 'A day excursion to Tsomgo Lake (departure at 09:00 to 09:30 AM hrs) - situated at a height of 3,780 Mts. with an average depth of 50 ft & Baba Mandir - The shrine made in memory of sepoy Harbhajan Singh, Back to Gangtok. Evening free. Overnight stay at hotel.' },
-    { title: 'Gangtok to Bagdogra Airport/NJP Railway Station', meals: 'Breakfast',
-      text: 'Morning free for packing & personal activities. After breakfast transfer to NJP / IXB Airport for return journey - Tour Ends.' },
-  ],
-  inclusions: [
-    'Meet & Assistance on arrival.',
-    'Meals As per Map plan (Breakfast + Dinner) in Hotel',
-    'Pick up from Airport & transfer as per mention itinerary.',
-    'Transportation as mentioned above',
-    'Accommodation as mentioned above',
-    'Tour plan - As mentioned above.',
-    'Exclusive NAC/AC Vehicle for transfers & sightseeing as mentioned above.',
-    'All Hotel Applicable taxes.',
-    'Toll, Permit charge, driver Allowances, Fuel, Intercity/State Permit Charge, Parking Etc',
-  ],
-  exclusions: [
-    'Airfare / Train Fare',
-    'Boating, Paragliding, Horse / Yak ride, River Rafting or any activity not mentioned in the package',
-    'Meals, beverages, laundry or any personal expenses which are not mentioned in the inclusions',
-    'GST 5% payable to Govt.',
-  ],
-  notes: [
-    'The above package can be customized as per the customer’s Requirement.',
-    'Check In time 12:00 noon & check out Time 10:00 noon as per Hotel Policies',
-    'Meals Timings must be followed as per the instructed time of the hotels. For any un-availed meals we shall not be responsible.',
-    'We shall not be responsible for any cancellation of cabs or buses due to bad weather & are not liable for it.',
-    'In North-East, the facilities of Hotel, Services, and Aids etc. cannot be matched to developed destinations. Hotels are categorized on the basis of location, Services and costing and not as per Star Categorization i.e.; 1*, 2*, 3* and so on.',
-    'We may have to re-schedule the sightseeing days due to closing of any monument during that particular day as to ensure smooth execution of tours.',
-    'Extra cost would be applicable for any unforeseen event.',
-    'It is obligatory to carry any photo ID card with address, 02 duplicates & 04 Passport size Photos for all travelers while heading out to Tsomgo Lake, Nathula Pass, Baba Mandir & Lachung - Yumthang Valley. These places are restricted areas and permits have to be taken from Indian Army & Govt. of Sikkim to visit those places.',
-  ],
+  // Har package ki apni details src/packageDetails.json mein hain. Yeh sirf fallback hai.
+  bannerImage: '',
+  description: '',
+  gallery: [],
+  itinerary: [],
+  inclusions: [],
+  exclusions: [],
+  notes: [],
   paymentPolicy: [
-    '30% of the total tour amount to be paid at the time of initial booking',
-    'Another 50% to be paid 30 days prior to the departure date',
-    'Another 20% to be paid 07 days prior to the departure date',
+    '30% of the tour cost at the time of booking',
+    '50% at least 30 days before departure',
+    'Remaining 20% at least 7 days before departure',
   ],
-  cancellationIntro: `In case of any cancellation, ${brand.name} Holidays & Travels must be informed about it in writing (Email). Below are the cancellation charges that will be effective from the day we receive the cancellation letter:`,
+  cancellationIntro: `Cancellations must be sent to ${brand.name} in writing (email). Charges below apply from the date we receive your cancellation:`,
   cancellationPolicy: [
-    '30 or more days prior to departure - 30% of tour cost',
-    '29-16 days prior to departure - 60% of tour cost',
-    '15-08 days prior to departure - 75% of tour cost',
-    '07-03 days prior to departure - 85% of tour cost',
-    'Cancellation done 2 days prior to departure, or no show - NO REFUND',
+    '30 days or more before departure – 30% of tour cost',
+    '29 to 16 days before departure – 60% of tour cost',
+    '15 to 8 days before departure – 75% of tour cost',
+    '7 to 3 days before departure – 85% of tour cost',
+    'Within 2 days of departure or no-show – no refund',
   ],
   seasons: ['January - March', 'April - June', 'July - September', 'October - December'],
-  hotelPackages: [
-    {
-      name: 'Deluxe Package',
-      image: '',
-      hotels: ['Hotel White Yak - 3 Star - Darjeeling', 'Sai Residency - 3 Star - Gangtok'],
-    },
-  ],
+  hotelPackages: [],
 }
 
 // ------------------------------------------------------------------
@@ -302,14 +279,5 @@ const allPackages = (() => {
 
 export const packagesList = [...allPackages.values()]
 
-export function getPackage(slug) {
-  const p = allPackages.get(slug)
-  if (!p) return null
-  const fill = (v) =>
-    typeof v === 'string' ? v.replace(/\{brand\}/g, brand.name)
-    : Array.isArray(v) ? v.map(fill)
-    : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, fill(x)]))
-    : v
-  const own = fill(vigoDetails[slug] || {})
-  return { ...p, details: { ...defaultDetails, ...own, ...(p.details || {}) } }
-}
+// Package ki poori details (itinerary, policies) -> src/packageData.js (sirf package page pe load hoti hai)
+export const findPackage = (slug) => allPackages.get(slug) || null

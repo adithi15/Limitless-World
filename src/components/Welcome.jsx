@@ -18,10 +18,10 @@ export default function Welcome() {
         transition={{ duration: 0.8 }}
       >
         <SectionTitle plain="Welcome to" accent={brand.name}>
-          <motion.h5 variants={{ hidden: { opacity: 0 }, show: { opacity: 1 } }}>
-            "{brand.name}" is an Indian based specialist niche service provider for the
-            tourism and events markets both domestically and internationally
-          </motion.h5>
+          <motion.p className="spe-h5" variants={{ hidden: { opacity: 0 }, show: { opacity: 1 } }}>
+            {brand.name} &amp; Holidays is a Mumbai-based tour operator in Dahisar West, planning
+            holidays, honeymoons, educational tours and industrial visits across India and abroad
+          </motion.p>
         </SectionTitle>
 
         <motion.ul className="features" variants={stagger(0.18)} {...inView}>

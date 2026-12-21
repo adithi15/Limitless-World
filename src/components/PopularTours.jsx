@@ -37,7 +37,7 @@ export default function PopularTours() {
               <div className="place-body">
                 <h3><a href={packageUrl(t)} onClick={go(packageUrl(t))}>{t.title}</a></h3>
                 <p><FiMapPin /> {t.route}</p>
-                <h4>Package Starting from <strong>{formatPrice(t.price)}</strong></h4>
+                <p className="place-from">Package Starting from <strong>{formatPrice(t.price)}</strong></p>
                 <motion.a className="link-btn" href={packageUrl(t)} onClick={go(packageUrl(t))} whileTap={{ scale: 0.94 }}>
                   Book Now <motion.span className="btn-arrow" variants={{ hover: { x: 5 } }}><FiArrowRight /></motion.span>
                 </motion.a>

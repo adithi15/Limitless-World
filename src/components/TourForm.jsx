@@ -80,49 +80,49 @@ export default function TourForm({ onDone, destination = '' }) {
       {error && <div className="err-mess" role="alert">{error}</div>}
       <input type="text" name="website" value={f.website} onChange={set('website')} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
       <div className="frow">
-        <input required maxLength={80} autoComplete="name" placeholder="Name *" value={f.name} onChange={set('name')} />
-        <input required maxLength={120} type="email" autoComplete="email" placeholder="Email *" value={f.email} onChange={set('email')} />
+        <input required maxLength={80} autoComplete="name" aria-label="Name" placeholder="Name *" value={f.name} onChange={set('name')} />
+        <input required maxLength={120} type="email" autoComplete="email" aria-label="Email" placeholder="Email *" value={f.email} onChange={set('email')} />
       </div>
       <div className="frow">
-        <input required type="tel" maxLength={14} autoComplete="tel" pattern="[0-9+ ]{10,14}" placeholder="Contact No *" value={f.phone} onChange={set('phone')} />
-        <input type="number" min="1" max="60" placeholder="No of days" value={f.days} onChange={set('days')} />
+        <input required type="tel" maxLength={14} autoComplete="tel" pattern="[0-9+ ]{10,14}" aria-label="Contact number" placeholder="Contact No *" value={f.phone} onChange={set('phone')} />
+        <input type="number" min="1" max="60" aria-label="Number of days" placeholder="No of days" value={f.days} onChange={set('days')} />
       </div>
       <div className="frow one">
-        <input type="text" placeholder="Departure Date" value={f.date}
+        <input type="text" aria-label="Departure date" placeholder="Departure Date" value={f.date}
           onFocus={(e) => (e.target.type = 'date')}
           onBlur={(e) => !e.target.value && (e.target.type = 'text')}
           onChange={set('date')} />
       </div>
       <div className="frow">
-        <input maxLength={60} placeholder="Select Origin City" value={f.origin} onChange={set('origin')} />
-        <input maxLength={60} placeholder="Select Destination City" value={f.destination} onChange={set('destination')} />
+        <input maxLength={60} aria-label="Origin city" placeholder="Select Origin City" value={f.origin} onChange={set('origin')} />
+        <input maxLength={60} aria-label="Destination city" placeholder="Select Destination City" value={f.destination} onChange={set('destination')} />
       </div>
       <div className="frow">
-        <select value={f.hotel} onChange={set('hotel')}>
+        <select aria-label="Hotel category" value={f.hotel} onChange={set('hotel')}>
           <option value="">Select Hotel Category</option>
           <option>3 Star</option><option>4 Star</option><option>5 Star</option>
         </select>
-        <select value={f.adults} onChange={set('adults')}>
+        <select aria-label="Number of adults" value={f.adults} onChange={set('adults')}>
           <option value="">No of adults (+12 years)</option>
           {range.map((n) => <option key={n}>{n}</option>)}
         </select>
       </div>
       <div className="frow">
-        <select value={f.child6} onChange={set('child6')}>
+        <select aria-label="Children 0-6 years" value={f.child6} onChange={set('child6')}>
           <option value="">No of Childrens (0-6 Years)</option>
           {range.map((n) => <option key={n}>{n}</option>)}
         </select>
-        <select value={f.child12} onChange={set('child12')}>
+        <select aria-label="Children 0-12 years" value={f.child12} onChange={set('child12')}>
           <option value="">No of Childrens (0-12 Years)</option>
           {range.map((n) => <option key={n}>{n}</option>)}
         </select>
       </div>
       <div className="frow">
-        <select value={f.minBudget} onChange={set('minBudget')}>
+        <select aria-label="Minimum budget" value={f.minBudget} onChange={set('minBudget')}>
           <option value="">Min Budget</option>
           <option>₹10,000</option><option>₹50,000</option><option>₹1,00,000</option><option>₹1,50,000</option>
         </select>
-        <select value={f.maxBudget} onChange={set('maxBudget')}>
+        <select aria-label="Maximum budget" value={f.maxBudget} onChange={set('maxBudget')}>
           <option value="">Max Budget</option>
           <option>₹50,000</option><option>₹1,00,000</option><option>₹1,50,000</option>
           <option>₹2,00,000</option><option>More than ₹2,00,000</option>

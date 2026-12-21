@@ -4,7 +4,8 @@ import {
   FaUmbrellaBeach, FaRegClock, FaCheckCircle, FaTimesCircle, FaInfoCircle, FaRupeeSign,
   FaFacebookF, FaWhatsapp, FaPhoneAlt, FaChevronLeft, FaChevronRight, FaStar, FaHotel,
 } from 'react-icons/fa'
-import { brand, getPackage, packagesList, formatPrice } from '../data'
+import { brand, packagesList, formatPrice } from '../data'
+import { getPackage } from '../packageData'
 import { Link, useGo, packageUrl } from '../lib/router'
 import ImageBox from '../components/ImageBox'
 import { fadeUp, stagger, inView, ease } from '../lib/motion'
@@ -48,7 +49,7 @@ function Gallery({ images }) {
       </div>
       <div className="gallery-thumbs">
         {images.map((src, k) => (
-          <button key={k} className={`g-thumb ${k === i ? 'on' : ''}`} onClick={() => { setDir(k > i ? 1 : -1); setI(k) }}>
+          <button key={k} aria-label={`Show photo ${k + 1}`} className={`g-thumb ${k === i ? 'on' : ''}`} onClick={() => { setDir(k > i ? 1 : -1); setI(k) }}>
             <ImageBox src={src} alt="" className="g-thumb-img" small />
           </button>
         ))}
@@ -165,9 +166,9 @@ export default function PackageDetail({ slug, onBook }) {
             {d.notes.length > 0 && <Block title="Notes"><List items={d.notes} icon={FaInfoCircle} cls="note" /></Block>}
 
             <Block title="Booking & Cancellation Policy">
-              <h5 className="pol-head">Payment Policy</h5>
+              <h4 className="pol-head">Payment Policy</h4>
               <List items={d.paymentPolicy} icon={FaCheckCircle} cls="inc" />
-              <h5 className="pol-head">Cancellation Policy</h5>
+              <h4 className="pol-head">Cancellation Policy</h4>
               <p className="tour-text">{d.cancellationIntro}</p>
               <List items={d.cancellationPolicy} icon={FaTimesCircle} cls="exc" />
             </Block>
@@ -183,9 +184,9 @@ export default function PackageDetail({ slug, onBook }) {
               </motion.ul>
             </motion.div>
 
-            {d.hotelPackages.map((h) => (
+            {d.hotelPackages.map((h, hi) => (
               <motion.div className="hotel-card" key={h.name} variants={fadeUp} {...inView} whileHover={{ y: -4 }}>
-                <ImageBox src={h.image} alt={h.name} className="hotel-img" />
+                <ImageBox src={h.image || d.gallery[(hi + 1) % d.gallery.length] || p.image} alt={`${h.name} – ${p.title}`} className="hotel-img" small />
                 <div className="hotel-info">
                   <h3><FaHotel /> {h.name}</h3>
                   <ul>
@@ -211,8 +212,8 @@ export default function PackageDetail({ slug, onBook }) {
             <motion.div className="side-box" initial={{ opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.5 }}>
               <h3>Share This Package</h3>
               <ul className="side-share">
-                <li><a className="s-facebook" target="_blank" rel="noreferrer" href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`}><FaFacebookF /></a></li>
-                <li><a className="s-whatsapp" target="_blank" rel="noreferrer" href={`https://wa.me/?text=${shareText}%20${shareUrl}`}><FaWhatsapp /></a></li>
+                <li><a className="s-facebook" aria-label="Share on Facebook" target="_blank" rel="noreferrer" href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`}><FaFacebookF /></a></li>
+                <li><a className="s-whatsapp" aria-label="Share on WhatsApp" target="_blank" rel="noreferrer" href={`https://wa.me/?text=${shareText}%20${shareUrl}`}><FaWhatsapp /></a></li>
               </ul>
             </motion.div>
 

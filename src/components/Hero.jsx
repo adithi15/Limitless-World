@@ -3,8 +3,10 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { FiSearch } from 'react-icons/fi'
 import { heroImage, heroStats } from '../data'
 import { ease } from '../lib/motion'
+import { useGo } from '../lib/router'
 
 export default function Hero() {
+  const go = useGo()
   const ref = useRef(null)
   const [q, setQ] = useState('')
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
@@ -30,9 +32,9 @@ export default function Hero() {
       <div className="container hero-content">
         <div className="hero-top">
           <motion.h1
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease, delay: 0.3 }}
+            initial={{ y: 30 }}
+            animate={{ y: 0 }}
+            transition={{ duration: 0.8, ease }}
           >
             Plan Your Travel Now!
           </motion.h1>
@@ -76,7 +78,7 @@ export default function Hero() {
                 show: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 150, damping: 15 } },
               }}
             >
-              <motion.a href="#" whileHover={{ y: -8 }} whileTap={{ scale: 0.96 }}>
+              <motion.a href={s.href} onClick={go(s.href)} whileHover={{ y: -8 }} whileTap={{ scale: 0.96 }}>
                 <motion.img src={s.icon} alt="" whileHover={{ scale: 1.15, rotate: -6 }} />
                 <span>{s.label}</span>
               </motion.a>
