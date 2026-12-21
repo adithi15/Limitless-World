@@ -21,7 +21,7 @@ export default function Enquiry() {
           </motion.div>
           <motion.div className="enquiry-img" variants={fadeRight} {...inView}>
             <motion.div animate={{ y: [0, -12, 0] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}>
-              <ImageBox src={enquiryImage} alt="Happy family holiday" className="family-img" />
+              <ImageBox src={enquiryImage} alt="Shikara boats on Dal Lake, Kashmir" className="family-img" />
             </motion.div>
             <motion.div
               className="enq-badge"

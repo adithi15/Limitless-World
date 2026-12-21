@@ -46,6 +46,8 @@ function Pages({ onBook }) {
 
 export default function App() {
   const [modal, setModal] = useState(false)
+  const [dest, setDest] = useState('')
+  const openModal = (d) => { setDest(typeof d === 'string' ? d : ''); setModal(true) }
 
   // Pehli baar site khulne pe "Customize your Tour" popup (ek session mein ek hi baar)
   useEffect(() => {
@@ -53,7 +55,7 @@ export default function App() {
     try { seen = sessionStorage.getItem('lw-popup') === '1' } catch {}
     if (seen) return
     const t = setTimeout(() => {
-      setModal(true)
+      openModal()
       try { sessionStorage.setItem('lw-popup', '1') } catch {}
     }, 3500)
     return () => clearTimeout(t)
@@ -63,12 +65,12 @@ export default function App() {
     // reducedMotion="user": jinke system mein "reduce motion" on hai unke liye animations halki ho jaati hain
     <MotionConfig reducedMotion="user">
       <Router>
-        <Header onCustomize={() => setModal(true)} />
-        <Pages onBook={() => setModal(true)} />
+        <Header onCustomize={openModal} />
+        <Pages onBook={() => openModal()} />
         <Footer />
         <ShareFloat />
         <BackToTop />
-        <CustomizeModal open={modal} onClose={() => setModal(false)} />
+        <CustomizeModal open={modal} destination={dest} onClose={() => setModal(false)} />
       </Router>
     </MotionConfig>
   )

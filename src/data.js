@@ -40,9 +40,28 @@ export const menu = [
     ],
   },
   { title: 'Honeymoon', items: ['Indian Destinations'] },
+  { title: 'Education Tour', items: [] },
   { title: 'Corporate', items: [] },
   { title: 'Contact Us', items: [] },
 ]
+
+// Menu (India / International / Honeymoon) ka item click karne pe kaunsa package page khule.
+// Jis item ka package nahi hai, uspe "Customize your Tour" form khulta hai (destination bhara hua).
+export const menuPackages = {
+  'Himachal Tourism Package': 'golden-himachal-tour',
+  'Andaman Tourism': 'andaman-tour-in-budget',
+  'Kerala': 'kharismatic-kerala-god-s-own-country',
+  'Goa': 'love-in-goa-honeymoon-special',
+  'North East India': 'darjeeling-and-gangtok-tour',
+  'Kashmir': 'ladakh-ex-srinagar-special-customised',
+  'Ladakh': 'ladakh-ex-srinagar-special-customised',
+  'Hong Kong & Macau': 'hong-kong-with-macau',
+  'Thailand': 'magic-of-thailand',
+  'Singapore': 'super-singapore',
+  'Malaysia': 'malaysia-langkawi-island-kuala-lumpur',
+  'Sri Lanka': 'srilanka-splendid',
+  'Indian Destinations': 'love-in-goa-honeymoon-special',
+}
 
 export const heroStats = [
   { label: '11000+ Satisfied Clients', icon: '/images/icons/clients.png' },
@@ -94,7 +113,7 @@ export const popularTours = [
   { title: 'Ladakh - Ex Srinagar Special Customised', route: 'Srinagar - Kargil - Leh - Nubra & Pangong..', price: 35000, image: '' },
 ]
 
-export const enquiryImage = '' // e.g. '/images/family.png'
+export const enquiryImage = '/images/enquiry/kashmir-dal-lake.webp'
 
 export const footerLinks = [
   'Home', 'Profile', 'Contact Us', 'Terms', 'Privacy Policy', "FAQ's", 'Booking & Cancellation Policy',

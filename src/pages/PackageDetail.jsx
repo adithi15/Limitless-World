@@ -39,7 +39,6 @@ function Gallery({ images }) {
             dragConstraints={{ left: 0, right: 0 }}
             onDragEnd={(e, info) => { if (info.offset.x < -60) go(1); else if (info.offset.x > 60) go(-1) }}
           >
-            <ImageBox src={images[i]} alt="" className="gallery-blur" small eager />
             <ImageBox src={images[i]} alt={`Photo ${i + 1}`} className="gallery-img" eager />
           </motion.div>
         </AnimatePresence>

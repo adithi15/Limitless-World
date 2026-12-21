@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { brand } from '../data'
 import TourForm from './TourForm'
 
-export default function CustomizeModal({ open, onClose }) {
+export default function CustomizeModal({ open, onClose, destination = '' }) {
   useEffect(() => {
     const esc = (e) => e.key === 'Escape' && onClose()
     document.addEventListener('keydown', esc)
@@ -41,7 +41,7 @@ export default function CustomizeModal({ open, onClose }) {
               We look forward to serve you from our heart{' '}
               <motion.span className="heart" animate={{ scale: [1, 1.3, 1] }} transition={{ duration: 1, repeat: Infinity }}>❤</motion.span>
             </motion.p>
-            <TourForm onDone={onClose} animated />
+            <TourForm key={destination} destination={destination} onDone={onClose} animated />
           </motion.div>
         </motion.div>
       )}

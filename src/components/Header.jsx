@@ -1,12 +1,27 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion'
 import { FiMenu, FiX, FiMapPin, FiPhone, FiChevronDown } from 'react-icons/fi'
-import { brand, menu } from '../data'
+import { brand, menu, menuPackages } from '../data'
 import { ease } from '../lib/motion'
-import { Link } from '../lib/router'
+import { Link, useRouter } from '../lib/router'
 
-function DesktopItem({ m }) {
+// Menu item click: package hai to uska page, warna Customize form (destination ke saath)
+function useMenuClick(onCustomize) {
+  const { navigate } = useRouter()
+  return (item, after) => (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return
+    e.preventDefault()
+    const slug = menuPackages[item]
+    if (slug) navigate('/package/' + slug)
+    else onCustomize(item)
+    after && after()
+  }
+}
+const itemHref = (item) => (menuPackages[item] ? '/package/' + menuPackages[item] : '#')
+
+function DesktopItem({ m, onCustomize }) {
   const [hover, setHover] = useState(false)
+  const click = useMenuClick(onCustomize)
   const hasDrop = m.items.length > 0
   return (
     <motion.li
@@ -15,7 +30,7 @@ function DesktopItem({ m }) {
       onMouseLeave={() => setHover(false)}
       className={hover ? 'active' : ''}
     >
-      <a href="#">
+      <a href="#" onClick={hasDrop ? (e) => e.preventDefault() : click(m.title)}>
         {m.title}
         {hasDrop && (
           <motion.span animate={{ rotate: hover ? 180 : 0 }} className="caret-wrap">
@@ -37,7 +52,7 @@ function DesktopItem({ m }) {
             <motion.ul initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.015 } } }}>
               {m.items.map((i) => (
                 <motion.li key={i} variants={{ hidden: { opacity: 0, x: -8 }, show: { opacity: 1, x: 0 } }}>
-                  <a href="#">{i}</a>
+                  <a href={itemHref(i)} onClick={click(i, () => setHover(false))}>{i}</a>
                 </motion.li>
               ))}
             </motion.ul>
@@ -48,12 +63,13 @@ function DesktopItem({ m }) {
   )
 }
 
-function MobileItem({ m, onNavigate }) {
+function MobileItem({ m, onNavigate, onCustomize }) {
   const [open, setOpen] = useState(false)
+  const click = useMenuClick(onCustomize)
   const hasDrop = m.items.length > 0
   return (
     <motion.li variants={{ hidden: { opacity: 0, x: -20 }, show: { opacity: 1, x: 0 } }}>
-      <a href="#" onClick={(e) => { if (hasDrop) { e.preventDefault(); setOpen(!open) } else onNavigate() }}>
+      <a href="#" onClick={hasDrop ? (e) => { e.preventDefault(); setOpen(!open) } : click(m.title, onNavigate)}>
         {m.title}
         {hasDrop && (
           <motion.span animate={{ rotate: open ? 180 : 0 }} className="caret-wrap"><FiChevronDown /></motion.span>
@@ -68,7 +84,7 @@ function MobileItem({ m, onNavigate }) {
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3, ease }}
           >
-            {m.items.map((i) => <li key={i}><a href="#" onClick={onNavigate}>{i}</a></li>)}
+            {m.items.map((i) => <li key={i}><a href={itemHref(i)} onClick={click(i, onNavigate)}>{i}</a></li>)}
           </motion.ul>
         )}
       </AnimatePresence>
@@ -101,7 +117,7 @@ export default function Header({ onCustomize }) {
             <li><FiPhone /> <span>Phone: <a href={`tel:${brand.phoneLink}`}>{brand.phone}</a></span></li>
           </ul>
           <ul className="topbar-right">
-            <li><button className="tb-btn tb-customize" onClick={onCustomize}>Customize</button></li>
+            <li><button className="tb-btn tb-customize" onClick={() => onCustomize()}>Customize</button></li>
             <li><a className="tb-btn tb-signin" href="#">Sign In</a></li>
             <li><a className="tb-btn tb-signup" href="#">Sign Up</a></li>
           </ul>
@@ -137,7 +153,7 @@ export default function Header({ onCustomize }) {
 
           <nav className="main-menu">
             <motion.ul initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.08, delayChildren: 0.5 } } }}>
-              {menu.map((m) => <DesktopItem key={m.title} m={m} />)}
+              {menu.map((m) => <DesktopItem key={m.title} m={m} onCustomize={onCustomize} />)}
             </motion.ul>
           </nav>
 
@@ -161,7 +177,7 @@ export default function Header({ onCustomize }) {
               transition={{ duration: 0.35, ease }}
             >
               <motion.ul initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.06, delayChildren: 0.1 } } }}>
-                {menu.map((m) => <MobileItem key={m.title} m={m} onNavigate={() => setOpen(false)} />)}
+                {menu.map((m) => <MobileItem key={m.title} m={m} onNavigate={() => setOpen(false)} onCustomize={onCustomize} />)}
               </motion.ul>
             </motion.nav>
           )}
