@@ -2,9 +2,8 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { brand } from '../data'
 
-// Enquiry email FormSubmit.co se jaata hai (koi API key nahi chahiye).
-// Pehli enquiry pe FormSubmit ek "Activate Form" email bhejta hai -> usme Activate dabana hai.
-const FORM_ENDPOINT = `https://formsubmit.co/ajax/${brand.email}`
+// Enquiry email Web3Forms se jaata hai (access key data.js mein: brand.web3formsKey)
+const FORM_ENDPOINT = 'https://api.web3forms.com/submit'
 
 const LABELS = {
   name: 'Name', email: 'Email', phone: 'Contact No', days: 'No of days', date: 'Departure Date',
@@ -37,10 +36,10 @@ export default function TourForm({ onDone, destination = '' }) {
       Object.entries(f).filter(([k]) => k !== 'website').map(([k, v]) => [k, String(v).trim().slice(0, 200)])
     )
     const body = {
-      _subject: `New enquiry: ${clean.destination || 'Holiday'} - ${clean.name}`,
-      _template: 'table',
-      _captcha: 'false',
-      _replyto: clean.email,
+      access_key: brand.web3formsKey,
+      subject: `New enquiry: ${clean.destination || 'Holiday'} - ${clean.name}`,
+      from_name: `${brand.name} Website`,
+      replyto: clean.email,
       Page: typeof window !== 'undefined' ? window.location.href : '',
     }
     for (const [k, label] of Object.entries(LABELS)) if (clean[k]) body[label] = clean[k]
@@ -53,7 +52,7 @@ export default function TourForm({ onDone, destination = '' }) {
         body: JSON.stringify(body),
       })
       const data = await res.json().catch(() => ({}))
-      if (!res.ok || String(data.success) === 'false') throw new Error(data.message || 'Failed')
+      if (!res.ok || data.success !== true) throw new Error(data.message || 'Failed')
       setSent(true)
       setF({ ...empty, destination })
       setTimeout(() => { setSent(false); onDone && onDone() }, 2500)

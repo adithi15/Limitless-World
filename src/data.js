@@ -16,6 +16,9 @@ export const brand = {
   phoneLink: '+919022052346',
   whatsapp: '919022052346',
   email: 'info@limitlessworld.in',
+  // Website enquiries Web3Forms se limitlesstourism@gmail.com pe aati hain.
+  // Yeh public access key hai (sirf aapke inbox pe email bhej sakti hai) - frontend mein rakhna safe hai.
+  web3formsKey: '4db08719-631e-44d1-a08c-da9497edad0d',
 }
 
 export const heroImage = '/images/srilanka/15.webp'
